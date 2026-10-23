@@ -3,6 +3,7 @@
   "name": "github",
   "repo": "rodrigop182/dani-site",
   "branch": "main",
+  "base_url": "https://dani-painel-auth.rodrigomartins.workers.dev",
   "commit_messages": {
    "update": "painel: {{path}}"
   }

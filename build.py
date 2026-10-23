@@ -313,6 +313,7 @@ def extract():
         files.append({"name": page, "label": label, "file": f"conteudo/{page}.json", "fields": fields})
     config = {
         "backend": {"name": "github", "repo": "rodrigop182/dani-site", "branch": "main",
+                    "base_url": "https://dani-painel-auth.rodrigomartins.workers.dev",  # "Entrar com GitHub" (Cloudflare Worker)
                     "commit_messages": {"update": "painel: {{path}}"}},
         "media_folder": "assets/painel", "public_folder": "/_site/assets/painel",
         "collections": [{"name": "site", "label": "Site da Dani", "editor": {"preview": False}, "files": files}],
