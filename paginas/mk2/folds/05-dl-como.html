@@ -1,0 +1,64 @@
+<section class="dl-como" aria-labelledby="dl-como-title">
+<div class="dl-como__wrap">
+<header class="dl-como__head">
+<h2 class="dl-como__title" id="dl-como-title">Como funciona</h2>
+<p class="dl-como__lead">Três passos, do pagamento à sua leitura em mãos.</p> 
+</header>
+<ol class="dl-como__steps">
+<li class="dl-como__step">
+<span class="dl-como__num" aria-hidden="true">1</span>
+<br /><h3 class="dl-como__step-title">Envie seus dados</h3>
+<p class="dl-como__step-text">Após a compra, envie seu nome completo de batismo e sua data de nascimento.</p> 
+</li>
+<li class="dl-como__step">
+<span class="dl-como__num" aria-hidden="true">2</span>
+<br /><h3 class="dl-como__step-title">Receba seu mapa</h3>
+<p class="dl-como__step-text">Seu mapa é elaborado exclusivamente para você e entregue em <strong><span data-prazo>3 dias úteis</span></strong>, em PDF, pelo e-mail ou WhatsApp.</p> 
+</li>
+<li class="dl-como__step">
+<span class="dl-como__num" aria-hidden="true">3</span>
+<br /><h3 class="dl-como__step-title">Tire suas dúvidas</h3>
+<p class="dl-como__step-text">Depois de receber sua leitura, você ainda pode esclarecer qualquer dúvida sobre as informações apresentadas.</p> 
+</li>
+</ol>
+</div>
+</section>
+<style>
+.dl-como{--c-ink:#500303;--c-wine:#620303;--c-text:#4a3c3c;--c-cream:#fdf0f0;--c-line:rgba(80,3,3,.16);--c-green:#1a5c35;width:100%;max-width:100%;box-sizing:border-box;position:relative;overflow:hidden;padding:clamp(56px,6.2vw,84px) 20px clamp(60px,6.6vw,88px);background:linear-gradient(180deg,#ffffff 0%, var(--c-cream) 100%);color:var(--c-text);font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif;}
+.dl-como *,.dl-como *::before,.dl-como *::after{box-sizing:border-box;}
+.dl-como p{margin:0;padding:0;}
+.dl-como ol,.dl-como ol.dl-como__steps{list-style:none;list-style-type:none;margin:0;padding:0;line-height:inherit;}
+.dl-como li{list-style:none;}
+.dl-como__wrap{width:min(100%,1120px);margin:0 auto;}
+.dl-como__head{margin:0 0 clamp(34px,3.6vw,48px);max-width:52ch;}
+.dl-como__title{margin:0 0 12px !important;padding:0 !important;color:var(--c-ink) !important;font-family:'Cormorant Garamond',Georgia,serif !important;font-size:clamp(30px,3.5vw,46px) !important;font-weight:600 !important;letter-spacing:-.024em !important;line-height:1.02 !important;}
+.dl-como__lead{font-size:clamp(15.5px,1.15vw,17.5px);line-height:1.55;color:var(--c-text);font-weight:500;}
+.dl-como__steps{display:grid;grid-template-columns:1fr;gap:0;}
+.dl-como__step{position:relative;padding:26px 0 26px 60px;border-top:1px solid var(--c-line);}
+.dl-como__step:first-child{border-top:none;padding-top:0;}
+.dl-como__step:last-child{padding-bottom:0;}
+.dl-como__num{position:absolute;left:0;top:26px;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--c-line);border-radius:50%;background:#fff;font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:600;line-height:1;color:var(--c-wine);letter-spacing:-.02em;}
+.dl-como__step:first-child .dl-como__num{top:0;}
+.dl-como__step-title{margin:0 0 8px !important;padding:0 !important;color:var(--c-ink) !important;font-family:'Cormorant Garamond',Georgia,serif !important;font-size:clamp(20px,2vw,25px) !important;font-weight:600 !important;letter-spacing:-.018em !important;line-height:1.08 !important;}
+.dl-como__step-text{font-size:clamp(15px,1.1vw,16.5px);line-height:1.62;max-width:52ch;}
+.dl-como__step-text strong{color:var(--c-ink);font-weight:700;}
+@media (min-width:880px){
+.dl-como__steps{grid-template-columns:repeat(3,1fr);column-gap:44px;}
+.dl-como__step{padding:0;border-top:none;padding-top:64px;}
+.dl-como__step:first-child{padding-top:64px;}
+.dl-como__num{top:0;}
+.dl-como__step::after{content:"";position:absolute;left:52px;right:-44px;top:20px;height:1px;background:var(--c-line);transform:scaleX(0);transform-origin:left center;transition:transform .9s cubic-bezier(.25,.8,.3,1);}
+.dl-como__step.is-in::after{transform:scaleX(1);}
+.dl-como__step:last-child::after{display:none;}
+}
+.dl-como__num{transition:background .5s ease, color .5s ease, border-color .5s ease;}
+.dl-como__step.is-in .dl-como__num{background:var(--c-wine, #620303);border-color:var(--c-wine, #620303);color:#fff;}
+html:not(.has-js) .dl-como__step::after{transform:scaleX(1);}
+@media (prefers-reduced-motion:reduce){
+.dl-como__step::after{transform:scaleX(1) !important;transition:none;}
+.dl-como__num{transition:none;}
+}
+</style>
+<script>
+(function(){"use strict";document.documentElement.classList.add("has-js");var passos=document.querySelectorAll(".dl-como__step");if(!passos.length)return;var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(reduce){Array.prototype.forEach.call(passos,function(el){el.classList.add("is-in");});return;}var io=new IntersectionObserver(function(entries,obs){entries.forEach(function(e){if(!e.isIntersecting)return;var i=Array.prototype.indexOf.call(passos,e.target);setTimeout(function(){e.target.classList.add("is-in");},i*180);obs.unobserve(e.target);});},{threshold:.35,rootMargin:"0px 0px -10% 0px"});Array.prototype.forEach.call(passos,function(el){io.observe(el);});})();
+</script>

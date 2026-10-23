@@ -1,0 +1,427 @@
+<style>
+.dani-home-banner-v4,
+.dani-home-banner-v4 * {
+  box-sizing: border-box;
+}
+
+.dani-home-banner-v4 {
+  --dani-wine: #500303;
+  --dani-wine-deep: #230101;
+  --dani-paper: #fff8f1;
+  --dani-paper-soft: #f5e7dc;
+  --dani-photo-gray: #8a867e;
+  --dani-ink: #171211;
+  --dani-gold: #b68b45;
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  min-height: clamp(640px, 54vw, 820px);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    linear-gradient(90deg, var(--dani-paper) 0%, var(--dani-paper) 39%, #eee6dc 52%, var(--dani-photo-gray) 100%);
+  color: var(--dani-ink);
+}
+
+.dani-home-banner-v4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.16;
+  mix-blend-mode: multiply;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.56'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(135deg, rgba(80, 3, 3, 0.07) 0 1px, transparent 1px 12px);
+  background-size: 180px 180px, auto;
+}
+
+.dani-home-banner-v4__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, var(--dani-paper) 0%, var(--dani-paper) 40%, #ded8cd 58%, var(--dani-photo-gray) 100%);
+}
+
+.dani-home-banner-v4__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(90deg, var(--dani-paper) 0%, rgba(255, 248, 241, 0.98) 38%, rgba(246, 239, 229, 0.86) 47%, rgba(204, 198, 187, 0.42) 58%, rgba(138, 134, 126, 0.1) 68%, transparent 78%),
+    linear-gradient(180deg, rgba(80, 3, 3, 0.02) 0%, transparent 48%, rgba(80, 3, 3, 0.2) 100%);
+}
+
+.dani-home-banner-v4__media picture,
+.dani-home-banner-v4__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dani-home-banner-v4__media img {
+  object-fit: cover;
+  object-position: 70% center;
+  filter:
+    saturate(0.98)
+    contrast(1.02);
+}
+
+.dani-home-banner-v4__wrap {
+  width: min(88%, 1280px);
+  min-height: inherit;
+  margin: 0 auto;
+  padding: clamp(72px, 7vw, 112px) 0 clamp(58px, 6vw, 90px);
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
+  align-items: center;
+}
+
+.dani-home-banner-v4__content {
+  width: min(100%, 610px);
+}
+
+.dani-home-banner-v4__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px !important;
+  color: var(--dani-wine) !important;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+  line-height: 1 !important;
+  text-transform: none;
+}
+
+.dani-home-banner-v4__eyebrow::before {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 1px;
+  background: var(--dani-gold);
+}
+
+.dani-home-banner-v4__title {
+  margin: 0 0 24px !important;
+  color: var(--dani-wine) !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(96px, 8.4vw, 158px) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 0.88 !important;
+}
+
+.dani-home-banner-v4__title span,
+.dani-home-banner-v4__title em {
+  display: block;
+}
+
+.dani-home-banner-v4__title em {
+  margin-top: -0.06em;
+  font-style: italic;
+  font-weight: 600;
+  color: #651010;
+}
+
+.dani-home-banner-v4__copy {
+  max-width: 535px;
+  margin: 0 0 32px !important;
+  color: rgba(23, 18, 17, 0.9) !important;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: clamp(20px, 1.45vw, 26px) !important;
+  font-weight: 500 !important;
+  line-height: 1.45 !important;
+}
+
+.dani-home-banner-v4__button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 62px;
+  padding: 20px 38px !important;
+  border: 1px solid var(--dani-wine) !important;
+  border-radius: 999px;
+  background: var(--dani-wine) !important;
+  color: var(--dani-paper) !important;
+  box-shadow: 0 18px 40px rgba(80, 3, 3, 0.22);
+  font-family: "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  text-align: center;
+  text-decoration: none !important;
+  text-transform: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+  white-space: nowrap;
+}
+
+.dani-home-banner-v4__button:hover,
+.dani-home-banner-v4__button:focus-visible {
+  background: var(--dani-wine-deep) !important;
+  color: var(--dani-paper) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 22px 48px rgba(80, 3, 3, 0.3);
+}
+
+@media (min-width: 1800px) {
+  .dani-home-banner-v4 {
+    min-height: clamp(760px, 43vw, 940px);
+  }
+
+  .dani-home-banner-v4__wrap {
+    width: min(82%, 1500px);
+  }
+
+  .dani-home-banner-v4__title {
+    font-size: clamp(156px, 6.7vw, 190px) !important;
+  }
+
+  .dani-home-banner-v4__copy {
+    max-width: 650px;
+    font-size: clamp(24px, 1.08vw, 29px) !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1100px) and (orientation: landscape) {
+  .dani-home-banner-v4 {
+    min-height: clamp(560px, 62vw, 690px);
+  }
+
+  .dani-home-banner-v4__wrap {
+    width: min(89%, 930px);
+    grid-template-columns: minmax(0, 0.84fr) minmax(0, 1fr);
+    padding-top: 54px;
+    padding-bottom: 42px;
+  }
+
+  .dani-home-banner-v4__title {
+    font-size: clamp(78px, 8.4vw, 106px) !important;
+  }
+
+  .dani-home-banner-v4__copy {
+    max-width: 430px;
+    font-size: 19px !important;
+  }
+}
+
+@media (max-width: 980px) and (orientation: portrait) {
+  .dani-home-banner-v4 {
+    min-height: 820px;
+    background: var(--dani-paper);
+  }
+
+  .dani-home-banner-v4__media {
+    inset: 0;
+    background:
+      linear-gradient(180deg, #e2cfc7 0%, #cfafa7 54%, var(--dani-paper) 100%);
+  }
+
+  .dani-home-banner-v4__media::after {
+    background:
+      linear-gradient(180deg, rgba(255, 248, 241, 0.02) 0%, rgba(255, 248, 241, 0.16) 46%, rgba(255, 248, 241, 0.88) 66%, var(--dani-paper) 100%);
+  }
+
+  .dani-home-banner-v4__media img {
+    object-fit: cover;
+    object-position: 66% center;
+    transform: none;
+  }
+
+  .dani-home-banner-v4__wrap {
+    width: min(88%, 640px);
+    min-height: 820px;
+    padding: clamp(26px, 7vw, 44px) 0 clamp(18px, 5vw, 34px);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .dani-home-banner-v4__content,
+  .dani-home-banner-v4__copy {
+    max-width: none;
+  }
+
+  .dani-home-banner-v4__eyebrow {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px !important;
+    color: var(--dani-ink) !important;
+    text-align: center;
+    font-size: 13px !important;
+  }
+
+  .dani-home-banner-v4__eyebrow::before {
+    display: none;
+  }
+
+  .dani-home-banner-v4__title {
+    margin-bottom: 10px !important;
+    font-size: clamp(82px, 23vw, 118px) !important;
+    line-height: 0.82 !important;
+  }
+
+  .dani-home-banner-v4__copy {
+    margin-bottom: 22px !important;
+    font-size: clamp(17px, 4.35vw, 24px) !important;
+    line-height: 1.4 !important;
+  }
+
+  .dani-home-banner-v4__button {
+    width: 100%;
+    max-width: 370px;
+    min-height: 58px;
+    padding: 18px 20px !important;
+    font-size: clamp(16px, 4vw, 18px) !important;
+  }
+}
+
+/* Tablet retrato: a foto e panoramica com a Dani a direita, entao o degrade
+   volta a ser HORIZONTAL (o vertical do bloco acima apagaria ela). */
+@media (min-width: 640px) and (max-width: 980px) and (orientation: portrait) {
+  .dani-home-banner-v4 {
+    background:
+      linear-gradient(90deg, var(--dani-paper) 0%, var(--dani-paper) 42%, #eee6dc 58%, var(--dani-photo-gray) 100%);
+  }
+
+  .dani-home-banner-v4__media {
+    background:
+      linear-gradient(90deg, var(--dani-paper) 0%, var(--dani-paper) 42%, #ded8cd 60%, var(--dani-photo-gray) 100%);
+  }
+
+  .dani-home-banner-v4__media::after {
+    background:
+      linear-gradient(90deg, var(--dani-paper) 0%, rgba(255, 248, 241, 0.96) 40%, rgba(250, 243, 235, 0.72) 52%, rgba(214, 208, 198, 0.24) 66%, transparent 80%),
+      linear-gradient(180deg, rgba(80, 3, 3, 0.02) 0%, transparent 58%, rgba(80, 3, 3, 0.16) 100%);
+  }
+
+  /* Com foto panoramica o texto volta pra ESQUERDA em duas colunas: o
+     empilhamento centralizado do bloco acima jogaria a copy em cima da Dani. */
+  .dani-home-banner-v4__wrap {
+    width: min(90%, 760px);
+    min-height: 820px;
+    padding: 56px 0 48px;
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
+    align-items: center;
+    justify-content: initial;
+    text-align: left;
+  }
+
+  .dani-home-banner-v4__content {
+    width: min(100%, 460px);
+  }
+
+  .dani-home-banner-v4__eyebrow {
+    display: inline-flex;
+    width: auto;
+    margin-bottom: 14px !important;
+    color: var(--dani-wine) !important;
+    text-align: left;
+    font-size: 12px !important;
+  }
+
+  .dani-home-banner-v4__eyebrow::before {
+    display: block;
+  }
+
+  .dani-home-banner-v4__title {
+    margin-bottom: 22px !important;
+    font-size: clamp(72px, 10.7vw, 96px) !important;
+    line-height: 0.88 !important;
+  }
+
+  .dani-home-banner-v4__copy {
+    max-width: 420px;
+    margin-bottom: 28px !important;
+    font-size: clamp(17px, 2.45vw, 20px) !important;
+    line-height: 1.45 !important;
+  }
+
+  .dani-home-banner-v4__button {
+    width: auto;
+    max-width: none;
+    min-height: 58px;
+    padding: 18px 28px !important;
+    font-size: clamp(15px, 2vw, 17px) !important;
+  }
+}
+
+/* Celular retrato: entra a versao vertical da foto (1080x1350) por ::before,
+   com fade dissolvendo no creme antes do titulo. Mesma receita ja aprovada
+   no hero da /mapa-karmico/. */
+@media (max-width: 639px) and (orientation: portrait) {
+  .dani-home-banner-v4__media::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 1;
+    height: 72%;
+    background: url("https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-mobile-v2.webp") center top / cover no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, rgba(0, 0, 0, 0.74) 76%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 58%, rgba(0, 0, 0, 0.74) 76%, transparent 100%);
+  }
+
+  .dani-home-banner-v4__media picture {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .dani-home-banner-v4,
+  .dani-home-banner-v4__wrap {
+    min-height: 750px;
+  }
+
+  .dani-home-banner-v4__wrap {
+    width: min(90%, 640px);
+    padding-bottom: 12px;
+  }
+
+  .dani-home-banner-v4__title {
+    font-size: clamp(76px, 22vw, 86px) !important;
+  }
+
+  .dani-home-banner-v4__copy {
+    font-size: 16px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dani-home-banner-v4__button {
+    transition: none;
+  }
+
+  .dani-home-banner-v4__button:hover,
+  .dani-home-banner-v4__button:focus-visible {
+    transform: none;
+  }
+}
+</style>
+
+<section class="dani-home-banner-v4" aria-labelledby="dani-home-banner-v4-title">
+  <div class="dani-home-banner-v4__media" aria-hidden="true">
+    <picture>
+<source media="(max-width: 639px) and (orientation: portrait)" srcset="https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-mobile-v2.webp">
+      <img src="https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-web-v2.webp" width="2550" height="700" loading="eager" fetchpriority="high" decoding="async" alt="">
+    </picture>
+  </div>
+
+  <div class="dani-home-banner-v4__wrap">
+    <div class="dani-home-banner-v4__content">
+      <p class="dani-home-banner-v4__eyebrow">Daniela Lefebvre</p> 
+      <h1 id="dani-home-banner-v4-title" class="dani-home-banner-v4__title"><span>Mapa</span><em>Kármico</em></h1>
+      <p class="dani-home-banner-v4__copy">Saiba quais caminhos percorrer para sua jornada ser um sucesso!</p> 
+      <a class="dani-home-banner-v4__button" href="/mapa-karmico/" data-track-cta="hero_home_saiba_mais" data-track-destination="/mapa-karmico/">Saiba mais</a>
+    </div>
+  </div>
+</section>

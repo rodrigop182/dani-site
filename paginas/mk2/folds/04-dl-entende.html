@@ -1,0 +1,186 @@
+<section class="dl-entende" aria-labelledby="dl-entende-title">
+  <div class="dl-entende__wrap">
+
+    <header class="dl-entende__head">
+      <span class="dl-entende__device" aria-hidden="true"></span>
+      <h2 class="dl-entende__title" id="dl-entende-title">Ao longo da leitura, você entende:</h2>
+    </header>
+
+    <div class="dl-entende__percurso">
+      <ol class="dl-entende__trilha">
+        <li class="dl-entende__passo">O motivo de determinadas situações continuarem se repetindo.</li>
+        <li class="dl-entende__passo">Quais questões pertencem ao seu karma.</li>
+        <li class="dl-entende__passo">Como essas questões influenciam sua vida hoje.</li>
+        <li class="dl-entende__passo">O que fazer para começar a se libertar desses padrões.</li>
+        <li class="dl-entende__passo">Como agir com mais segurança nas decisões importantes.</li>
+        <li class="dl-entende__passo">Como construir relacionamentos mais equilibrados.</li>
+        <li class="dl-entende__passo">Como abrir espaço para uma vida com mais prosperidade e leveza.</li>
+      </ol>
+
+      <p class="dl-entende__nota">Cada orientação é apresentada de forma simples, para que você consiga colocar em prática sem complicação.</p> 
+    </div>
+
+  </div>
+</section>
+
+<style>
+.dl-entende{
+  --e-ink:#500303;
+  --e-wine:#620303;
+  --e-cream:#fff8f1;
+  --e-text:#4a3c3c;
+  --e-muted:rgba(74,60,60,.76);
+  --e-line:rgba(80,3,3,.16);
+  --e-trail:rgba(80,3,3,.20);
+  width:100%; box-sizing:border-box;
+  position:relative; overflow:hidden; isolation:isolate;
+  padding:clamp(64px,6.4vw,96px) 20px clamp(68px,6.8vw,100px);
+  background:linear-gradient(180deg,var(--e-cream) 0%,#ffffff 100%);
+  color:var(--e-text);
+  font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif;
+}
+.dl-entende *,.dl-entende *::before,.dl-entende *::after{box-sizing:border-box;}
+
+.dl-entende::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  opacity:.16;
+  background:repeating-linear-gradient(135deg, rgba(98,3,3,.055) 0 1px, transparent 1px 13px);
+}
+
+.dl-entende p{margin:0;padding:0;}
+.dl-entende ol,
+.dl-entende ol.dl-entende__trilha{
+  list-style:none;list-style-type:none;
+  margin:0;padding:0;line-height:inherit;
+}
+.dl-entende li{list-style:none;}
+
+.dl-entende__wrap{
+  position:relative;z-index:1;
+  width:min(100%,1120px);margin:0 auto;
+}
+
+.dl-entende__head{text-align:center;margin:0 0 clamp(40px,4.4vw,56px);}
+.dl-entende__device{
+  display:block;width:8px;height:8px;margin:0 auto 20px;
+  background:var(--e-wine);transform:rotate(45deg);
+}
+.dl-entende__title{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  color:var(--e-ink);font-weight:700;
+  font-size:clamp(2rem,3.4vw,2.85rem);
+  line-height:1.08;
+  letter-spacing:-.022em;
+  margin:0 auto;
+  max-width:22ch;
+  text-wrap:balance;
+}
+
+.dl-entende__percurso{
+  
+  width:min(100%,46ch);
+  margin:0 auto;
+}
+
+ol.dl-entende__trilha{
+  --eixo: 6px;      
+  --recuo: 30px;    
+  position:relative;
+  padding-left:var(--recuo) !important;
+}
+
+.dl-entende__trilha::before{
+  content:"";position:absolute;
+  left:var(--eixo);top:1.5em;bottom:1.5em;width:2px;
+  transform:translateX(-1px);
+  background:linear-gradient(180deg,var(--e-trail) 0%,var(--e-trail) 70%,rgba(80,3,3,.05) 100%);
+  z-index:0;
+}
+
+.dl-entende__passo{
+  position:relative;z-index:1;
+  padding:14px 8px;
+  margin-left:-8px;                
+  border-radius:6px;
+  font-size:clamp(1rem,1.15vw,1.1rem);
+  line-height:1.55;
+  color:var(--e-ink);
+  font-weight:600;
+  transform-origin:left center;
+  transition:transform .3s cubic-bezier(.2,.7,.2,1), background .3s ease;
+}
+
+@media (hover:hover){
+  .dl-entende__passo:hover{
+    transform:scale(1.015);
+    background:rgba(98,3,3,.045);
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .dl-entende__passo{transition:none;}
+  .dl-entende__passo:hover{transform:none;}
+}
+
+.dl-entende__passo::before{
+  content:"";position:absolute;
+  left:calc(-1 * var(--recuo) + var(--eixo) - 7px + 8px);   
+  top:calc(.72em + 13px);
+  width:10px;height:10px;
+  background:var(--e-cream);
+  border:2px solid var(--e-wine);
+  box-shadow:0 0 0 4px var(--e-cream);
+  transform:rotate(45deg);
+  transition:background .35s ease;
+}
+
+.dl-entende__passo.is-in::before{background:var(--e-wine);}
+
+p.dl-entende__nota{
+  margin:clamp(28px,3vw,36px) 0 0 !important;
+  padding:clamp(22px,2.4vw,28px) 0 0 !important;
+  border-top:1px solid var(--e-line);
+  color:var(--e-muted) !important;
+  font-size:clamp(.94rem,1vw,1.02rem);
+  line-height:1.6;
+}
+
+@media (prefers-reduced-motion:no-preference){
+  html.has-js .dl-entende__passo.dl-r{opacity:0;transform:translateY(10px);}
+  html.has-js .dl-entende__passo.dl-r.is-in{
+    opacity:1;transform:none;
+    transition:opacity .5s ease,transform .55s cubic-bezier(.2,.8,.25,1);
+  }
+}
+html:not(.has-js) .dl-entende__passo::before{background:var(--e-wine);}
+@media (prefers-reduced-motion:reduce){
+  .dl-entende *{transition:none !important;}
+  .dl-entende__passo::before{background:var(--e-wine);}
+}
+
+@media (max-width:879px){
+  .dl-entende{padding:56px 16px 62px;}
+}
+</style>
+
+<script>
+
+(function(){
+  "use strict";
+  document.documentElement.classList.add("has-js");
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var passos = document.querySelectorAll(".dl-entende__passo");
+  if (!passos.length) return;
+  Array.prototype.forEach.call(passos, function(el){ el.classList.add("dl-r"); });
+
+  var io = new IntersectionObserver(function(entries, obs){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add("is-in");
+      obs.unobserve(e.target);
+    });
+  }, { threshold: .35, rootMargin: "0px 0px -10% 0px" });
+
+  Array.prototype.forEach.call(passos, function(el){ io.observe(el); });
+})();
+</script>

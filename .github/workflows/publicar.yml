@@ -1,0 +1,40 @@
+name: publicar
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: python3 build.py
+      - name: upload to HostGator (one sftp connection: the host blocks bursts)
+        env:
+          KEY: ${{ secrets.SFTP_KEY }}
+          KNOWN: ${{ secrets.SFTP_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          {
+            echo "put out/inicio/index.html public_html/index.html"
+            for d in mapa-karmico mapa-karmico-2 f-a-q contato-2; do echo "put out/$d/index.html public_html/$d/index.html"; done
+            echo "put base/base.css public_html/_site/base.css"
+            echo "put base/base.js public_html/_site/base.js"
+            echo "put contato.php public_html/_site/contato.php"
+            echo "-mkdir public_html/painel"
+            echo "put painel/index.html public_html/painel/index.html"
+            echo "put painel/config.yml public_html/painel/config.yml"
+            if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^assets/'; then echo "put -r assets public_html/_site/assets"; fi
+          } > batch
+          for i in 1 2 3; do sftp -b batch -i ~/.ssh/deploy -P 2222 -o BatchMode=yes dan12453@sh-pro108.hostgator.com.br && break; sleep 60; done
+      - name: check live
+        run: |
+          prazo=$(python3 -c "import json;print(json.load(open('conteudo/site.json'))['prazo'])")
+          curl -fsS "https://danielalefebvre.com.br/mapa-karmico/?v=$GITHUB_SHA" | grep -q "data-prazo>$prazo<"

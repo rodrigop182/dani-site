@@ -1,0 +1,239 @@
+<section class="dl-faq">
+  <div class="dl-faq__wrap">
+
+    <header class="dl-faq__head">
+      <h2 class="dl-faq__title">Perguntas Frequentes (F.A.Q.)</h2>
+    </header>
+
+    <div class="dl-faq__list">
+
+      <div class="dl-faq__col">
+      <details class="dl-faq__item" name="dlfaq" open>
+        <summary class="dl-faq__q">
+          <span class="dl-faq__num">01</span>
+          <span class="dl-faq__pergunta">Quais horários?</span>
+          <span class="dl-faq__ico" aria-hidden="true"></span>
+        </summary>
+        <div class="dl-faq__a"><div class="dl-faq__a-in">
+          <p>Segunda a sexta: 09h às 18h</p>
+        </div></div>
+      </details>
+      <details class="dl-faq__item" name="dlfaq">
+        <summary class="dl-faq__q">
+          <span class="dl-faq__num">02</span>
+          <span class="dl-faq__pergunta">Como faço para agendar?</span>
+          <span class="dl-faq__ico" aria-hidden="true"></span>
+        </summary>
+        <div class="dl-faq__a"><div class="dl-faq__a-in">
+          <p>Para contratar seu atendimento <a href="https://wa.me/5521990860187" style="color:#620303;font-weight:600;text-decoration:underline;">clique aqui</a> e fale conosco.</p>
+        </div></div>
+      </details>
+      <details class="dl-faq__item" name="dlfaq">
+        <summary class="dl-faq__q">
+          <span class="dl-faq__num">03</span>
+          <span class="dl-faq__pergunta">Quais as formas de pagamento?</span>
+          <span class="dl-faq__ico" aria-hidden="true"></span>
+        </summary>
+        <div class="dl-faq__a"><div class="dl-faq__a-in">
+          <ul class="dl-faq__itens"><li>PIX</li><li>PicPay</li><li>Mercado Pago</li><li>Paypal</li><li>Boleto</li><li>Transferência</li></ul>
+        </div></div>
+      </details>
+      </div>
+
+      <div class="dl-faq__col">
+      <details class="dl-faq__item" name="dlfaq">
+        <summary class="dl-faq__q">
+          <span class="dl-faq__num">04</span>
+          <span class="dl-faq__pergunta">Em caso de devoluções</span>
+          <span class="dl-faq__ico" aria-hidden="true"></span>
+        </summary>
+        <div class="dl-faq__a"><div class="dl-faq__a-in">
+          <p>Prazo de DESISTÊNCIA com REEMBOLSO do MAPA KÁRMICO é de 72 horas.</p>
+        </div></div>
+      </details>
+      <details class="dl-faq__item" name="dlfaq">
+        <summary class="dl-faq__q">
+          <span class="dl-faq__num">05</span>
+          <span class="dl-faq__pergunta">Em caso de urgências</span>
+          <span class="dl-faq__ico" aria-hidden="true"></span>
+        </summary>
+        <div class="dl-faq__a"><div class="dl-faq__a-in">
+          <p>Caso você queira antecipação de qualquer um dos seus trabalhos solicitados, existe uma TAXA no valor de R$ 50,00.</p>
+        </div></div>
+      </details>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<style>
+.dl-faq{
+  --f-ink:#500303;
+  --f-wine:#620303;
+  --f-green:#1a5c35;
+  --f-text:#4a3c3c;
+  --f-cream:#fdf0f0;
+  --f-line:rgba(80,3,3,.16);
+  width:100%; box-sizing:border-box;
+  padding:64px 20px 72px;
+  background:var(--f-cream);
+  font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif;
+  color:var(--f-text);
+}
+.dl-faq *,.dl-faq *::before,.dl-faq *::after{box-sizing:border-box;}
+
+.dl-faq p{margin:0;padding:0;}
+.dl-faq ul,
+.dl-faq ul.dl-faq__itens{
+  list-style:none;list-style-type:none;margin:0;padding:0;line-height:inherit;
+}
+.dl-faq li{list-style:none;}
+
+.dl-faq summary{list-style:none;}
+.dl-faq summary::-webkit-details-marker{display:none;}
+.dl-faq summary::marker{content:"";}
+
+.dl-faq__wrap{max-width:1120px;margin:0 auto;}
+
+.dl-faq__list{max-width:760px;}
+@media (min-width:1000px){
+  .dl-faq__list{
+    max-width:none;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    column-gap:48px;
+    align-items:start;
+  }
+}
+
+.dl-faq__head{text-align:left;margin:0 0 40px;}
+.dl-faq__title{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  color:var(--f-ink);font-weight:600;
+  font-size:clamp(1.95rem,5.6vw,2.75rem);line-height:1.08;
+  margin:0;letter-spacing:-.005em;
+}
+
+p.dl-faq__sub{
+  
+  max-width:46ch;margin:16px 0 0 !important;
+  font-size:1.02rem;line-height:1.6;
+  color:var(--f-text);opacity:.9;
+  text-wrap:pretty;
+}
+
+.dl-faq__cta{text-align:center;margin-top:48px;}
+.dl-faq__btn{
+  position:relative;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;
+  width:100%;max-width:340px;min-height:56px;
+  padding:16px 32px;border-radius:999px;
+  background:var(--f-ink);color:#fff;
+  text-decoration:none;white-space:nowrap;
+  font-weight:700;font-size:1.08rem;letter-spacing:.005em;
+  box-shadow:0 16px 32px -16px rgba(80,3,3,.75);
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.dl-faq__btn:hover{
+  background:var(--f-wine);color:#fff;
+  transform:translateY(-2px);
+  box-shadow:0 24px 40px -18px rgba(80,3,3,.8);
+}
+.dl-faq__btn:active{transform:translateY(0);}
+.dl-faq__btn:focus-visible{outline:3px solid var(--f-wine);outline-offset:3px;}
+.dl-faq__btn::after{
+  content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);
+  transform:skewX(-18deg);pointer-events:none;
+  transition:left .55s ease;
+}
+.dl-faq__btn:hover::after{left:120%;}
+@media (prefers-reduced-motion:reduce){
+  .dl-faq__btn,.dl-faq__btn::after{transition:none;}
+  .dl-faq__btn:hover{transform:none;}
+}
+@media (min-width:600px){
+  .dl-faq__btn{width:auto;min-width:300px;}
+}
+
+.dl-faq__item{
+  border-top:1px solid var(--f-line);
+}
+.dl-faq__item:last-child{border-bottom:1px solid var(--f-line);}
+
+.dl-faq__q{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:22px 4px;cursor:pointer;
+  transition:color .2s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.dl-faq__q:hover .dl-faq__pergunta{color:var(--f-wine);}
+.dl-faq__q:focus-visible{outline:2px solid var(--f-wine);outline-offset:3px;border-radius:4px;}
+
+.dl-faq__num{
+  flex:0 0 auto;
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-size:1rem;font-weight:600;color:var(--f-wine);opacity:.55;
+  line-height:1.55;min-width:24px;letter-spacing:.02em;
+  font-variant-numeric:tabular-nums;
+}
+.dl-faq__pergunta{
+  flex:1 1 auto;
+  font-size:1.04rem;line-height:1.5;font-weight:600;color:var(--f-ink);
+  transition:color .2s ease;
+}
+
+.dl-faq__ico{
+  flex:0 0 auto;width:10px;height:10px;margin-top:.42em;
+  background:var(--f-wine);
+  transform:rotate(45deg);
+  transition:transform .3s ease,background .2s ease;
+}
+.dl-faq__item[open] .dl-faq__ico{transform:rotate(135deg);}
+.dl-faq__item[open] .dl-faq__pergunta{color:var(--f-wine);}
+.dl-faq__item[open] .dl-faq__num{opacity:1;}
+
+.dl-faq__a{
+  display:grid;grid-template-rows:0fr;
+  transition:grid-template-rows .32s ease;
+}
+.dl-faq__item[open] .dl-faq__a{grid-template-rows:1fr;}
+.dl-faq__a-in{overflow:hidden;padding-left:38px;}
+.dl-faq__a-in p{
+  font-size:1rem;line-height:1.65;max-width:62ch;
+  margin:0 0 12px !important;
+}
+.dl-faq__a-in > :last-child{margin-bottom:26px !important;}
+
+.dl-faq__itens{
+  columns:1;column-gap:36px;
+  margin:2px 0 26px !important;
+}
+.dl-faq__itens li{
+  position:relative;padding-left:20px;margin:0 0 9px;
+  font-size:.97rem;line-height:1.45;color:var(--f-text);
+  break-inside:avoid;
+}
+.dl-faq__itens li::before{
+  content:"";position:absolute;left:0;top:.52em;
+  width:6px;height:6px;background:var(--f-wine);opacity:.6;
+  transform:rotate(45deg);
+}
+
+@media (prefers-reduced-motion:reduce){
+  .dl-faq__a{transition:none;}
+  .dl-faq__ico{transition:none;}
+}
+
+@media (min-width:760px){
+  .dl-faq{padding:80px 32px 88px;}
+  .dl-faq__q{padding:24px 6px;gap:18px;}
+  .dl-faq__pergunta{font-size:1.1rem;}
+  .dl-faq__num{font-size:1.05rem;min-width:28px;}
+  .dl-faq__a-in{padding-left:52px;}
+  .dl-faq__itens{columns:2;}
+}
+</style>

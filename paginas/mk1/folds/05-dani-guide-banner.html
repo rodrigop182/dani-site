@@ -1,0 +1,320 @@
+<style>
+.dani-guide-banner,
+.dani-guide-banner * {
+  box-sizing: border-box;
+}
+
+.dani-guide-banner {
+  --dani-bg: #170303;
+  --dani-bg-soft: #250707;
+  --dani-wine: #620303;
+  --dani-cream: #fff8f1;
+  --dani-gold: #ffdaab;
+  --dani-text: rgba(255, 248, 241, 0.9);
+  --dani-muted: rgba(255, 248, 241, 0.74);
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  isolation: isolate;
+  padding: clamp(42px, 5.8vw, 72px) 20px;
+  background: linear-gradient(180deg, var(--dani-bg-soft) 0%, var(--dani-bg) 100%);
+  color: var(--dani-cream);
+}
+
+/* Camada de fundo isolada: o overflow fica AQUI, nunca no ancestral do sticky
+   (overflow != visible em qualquer ancestral desliga position: sticky). */
+.dani-guide-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(135deg, rgba(255, 218, 171, 0.035) 0 1px, transparent 1px 16px),
+    radial-gradient(circle at 17% 22%, rgba(98, 3, 3, 0.42), transparent 34%);
+}
+
+.dani-guide-banner__wrap {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(280px, 400px) minmax(0, 1fr);
+  align-items: stretch;
+  gap: clamp(38px, 4.8vw, 60px);
+}
+
+.dani-guide-banner__aside {
+  height: 100%;
+}
+
+.dani-guide-banner__aside-inner {
+  position: sticky;
+  top: clamp(24px, 6vh, 56px);
+  display: flex;
+  flex-direction: column;
+  /* Teto em px (nao vh: o Visual Builder do Divi ja estourou com vh/svh aqui).
+     A foto ocupa a altura da coluna e o vazio embaixo dela some. */
+  height: min(560px, 100%);
+}
+
+.dani-guide-banner__media {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+  background: #2a2220;
+}
+
+.dani-guide-banner__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  filter: saturate(0.98) contrast(1.02);
+}
+
+.dani-guide-banner__signature {
+  margin: 20px 0 0;
+  padding: 0;
+  color: var(--dani-cream);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(22px, 1.7vw, 26px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.dani-guide-banner__role {
+  margin: 6px 0 0;
+  padding: 0;
+  color: var(--dani-muted);
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.dani-guide-banner__content {
+  max-width: 690px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.dani-guide-banner__title {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  color: var(--dani-cream) !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(26px, 2.4vw, 34px) !important;
+  font-weight: 700 !important;
+  line-height: 1.06 !important;
+  letter-spacing: -0.02em !important;
+  text-wrap: balance;
+}
+
+.dani-guide-banner__title strong,
+.dani-guide-banner__title span {
+  color: var(--dani-gold) !important;
+  font-weight: 700 !important;
+}
+
+.dani-guide-banner__copy {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: 56ch;
+  color: var(--dani-text) !important;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: clamp(14.5px, 1.05vw, 16px) !important;
+  font-weight: 400 !important;
+  line-height: 1.42 !important;
+  letter-spacing: 0 !important;
+  text-wrap: pretty;
+}
+
+.dani-guide-banner__copy + .dani-guide-banner__copy {
+  margin-top: 10px !important;
+}
+
+.dani-guide-banner__copy strong {
+  color: #ffffff !important;
+  font-weight: 750 !important;
+}
+
+.dani-guide-banner__copy em {
+  font-style: normal !important;
+  color: var(--dani-gold) !important;
+  font-weight: 600 !important;
+}
+
+/* O tema do WP/Divi estiliza TODO blockquote com border-left azul e fundo.
+   Anular explicitamente: sem isso a barrinha do tema aparece so no ar,
+   nunca no preview local (onde nao existe CSS de tema). */
+.dani-guide-banner__quote {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-left: 0 !important;
+  background: none !important;
+  quotes: none !important;
+  color: var(--dani-gold) !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(17px, 1.32vw, 21px) !important;
+  font-style: italic !important;
+  font-weight: 600 !important;
+  line-height: 1.26 !important;
+  text-wrap: pretty;
+}
+
+/* Aspas decorativas que alguns temas injetam no blockquote. */
+.dani-guide-banner__quote::before,
+.dani-guide-banner__quote::after {
+  content: none !important;
+  display: none !important;
+}
+
+.dani-guide-banner__quote + .dani-guide-banner__copy,
+.dani-guide-banner__copy + .dani-guide-banner__quote,
+.dani-guide-banner__quote + .dani-guide-banner__quote {
+  margin-top: 18px !important;
+}
+
+.dani-guide-banner__rule {
+  width: 100%;
+  max-width: 56ch;
+  height: 1px;
+  margin: 20px 0 0;
+  border: 0;
+  background: linear-gradient(90deg, rgba(255, 218, 171, 0.42), rgba(255, 218, 171, 0));
+}
+
+.dani-guide-banner__rule + .dani-guide-banner__copy {
+  margin-top: 18px !important;
+}
+
+/* Assinatura ao pe da carta: so aparece no mobile, onde a coluna da foto
+   (que ja assina) vira empilhamento e sairia antes do titulo. */
+.dani-guide-banner__signoff {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .dani-guide-banner {
+    padding: 38px 18px 42px;
+  }
+
+  .dani-guide-banner__wrap {
+    width: min(100%, 520px);
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .dani-guide-banner__aside {
+    height: auto;
+  }
+
+  .dani-guide-banner__aside-inner {
+    position: static;
+    top: auto;
+    height: auto;
+  }
+
+  .dani-guide-banner__media {
+    width: 100%;
+    flex: 0 0 auto;
+    aspect-ratio: 4 / 5;
+    border-radius: 18px;
+  }
+
+  .dani-guide-banner__media img {
+    object-position: 50% 25%;
+  }
+
+  /* No mobile a foto encosta no titulo: nome e cargo viram assinatura no PE
+     da carta, senao empurram o H2 pra fora da primeira tela. */
+  .dani-guide-banner__aside .dani-guide-banner__signature,
+  .dani-guide-banner__aside .dani-guide-banner__role {
+    display: none;
+  }
+
+  .dani-guide-banner__signoff {
+    display: block;
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 218, 171, 0.22);
+  }
+
+  .dani-guide-banner__signoff .dani-guide-banner__signature {
+    margin: 0;
+    font-size: 23px;
+  }
+
+  .dani-guide-banner__content {
+    max-width: none;
+    text-align: left;
+    display: block;
+  }
+
+  .dani-guide-banner__title {
+    margin-bottom: 14px !important;
+    font-size: clamp(24px, 6.6vw, 29px) !important;
+  }
+
+  .dani-guide-banner__copy {
+    font-size: 14.5px !important;
+    line-height: 1.45 !important;
+  }
+
+  .dani-guide-banner__quote {
+    font-size: 20px !important;
+  }
+}
+</style>
+
+<section class="dani-guide-banner" aria-labelledby="dani-guide-banner-title">
+  <div class="dani-guide-banner__wrap">
+
+    <div class="dani-guide-banner__aside">
+     <div class="dani-guide-banner__aside-inner">
+      <figure class="dani-guide-banner__media">
+        <img src="https://danielalefebvre.com.br/_site/assets/r/dani-bio-poltrona-2026-sem-lua-710.webp" width="1066" height="1600" loading="lazy" decoding="async" alt="Daniela Lefebvre sentada em uma poltrona preta, vestida de preto">
+      </figure>
+     </div>
+    </div>
+
+    <div class="dani-guide-banner__content">
+      <h2 class="dani-guide-banner__title" id="dani-guide-banner-title">A história que deu origem à <span>minha missão</span></h2>
+
+      <p class="dani-guide-banner__copy">Quem me vê hoje não imagina tudo o que vivi para chegar até aqui.</p> 
+      <p class="dani-guide-banner__copy">Antes de conhecer o estudo das vidas passadas, enfrentei uma <strong>separação</strong>, <strong>dívida de R$ 140 mil</strong> e desafios que pareciam chegar todos juntos.</p> 
+
+      <blockquote class="dani-guide-banner__quote">Decidi então não aceitar mais a escassez como destino, no amor, no dinheiro, na vida.</blockquote>
+
+      <p class="dani-guide-banner__copy">Precisava entender por que algumas pessoas prosperam enquanto outras seguem presas ao mesmo ciclo, por mais que se esforcem.</p> 
+      <p class="dani-guide-banner__copy">A resposta veio no meu próprio <strong>Mapa Kármico</strong>.</p> 
+
+      <blockquote class="dani-guide-banner__quote">Finalmente minha vida fez sentido.</blockquote>
+
+      <p class="dani-guide-banner__copy">Descobri quem eu realmente sou e <em>minha missão</em>, e essa clareza foi o que me permitiu reconstruir tudo.</p> 
+
+      <hr class="dani-guide-banner__rule">
+
+      <p class="dani-guide-banner__copy">Hoje sou especialista em <strong>Vidas Passadas e Leitura Kármica</strong>. Já analisei <em>mais de 5 mil Mapas Kármicos</em>, ajudando pessoas a romper padrões repetitivos e viver com mais consciência, prosperidade e paz. Também sou mãe, avó, esposa e eterna estudante da espiritualidade e do comportamento humano.</p> 
+
+      <blockquote class="dani-guide-banner__quote">Não vendo promessas vazias.</blockquote>
+
+      <p class="dani-guide-banner__copy">Entrego uma leitura individual que revela a origem dos padrões que limitam sua vida, para você caminhar com segurança em direção ao que veio viver.</p> 
+      <p class="dani-guide-banner__copy">Compartilho minha história não para comparar dores, mas para mostrar que <strong>existe caminho quando tudo parece perdido</strong>. Eu também procurei respostas.</p> 
+
+      <blockquote class="dani-guide-banner__quote">Hoje, tenho a honra de ajudar você a encontrar as suas.</blockquote>
+
+    </div>
+  </div>
+</section>

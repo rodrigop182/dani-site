@@ -1,0 +1,75 @@
+<section class="dl-fale dl-fale--so-form">
+<div class="dl-fale__wrap">
+<div class="dl-fale__head">
+<h2 class="dl-fale__title">Ou preencha o formulário de contato</h2>
+<p class="dl-fale__sub">Saiba mais sobre os meus produtos!</p>
+</div>
+<div class="dl-fale__form-col">
+<form class="dl-fale__form" method="post" action="/_site/contato.php">
+<label class="dl-fale__label" for="dl-nome">Nome</label>
+<input class="dl-fale__input" id="dl-nome" name="et_pb_contact_name_0" type="text" autocomplete="name" required>
+<label class="dl-fale__label" for="dl-email">E-mail</label>
+<input class="dl-fale__input" id="dl-email" name="et_pb_contact_email_0" type="email" autocomplete="email" required>
+<label class="dl-fale__label" for="dl-msg">Mensagem</label>
+<textarea class="dl-fale__input dl-fale__msg" id="dl-msg" name="et_pb_contact_message_0" rows="5" required></textarea>
+<input class="dl-fale__hp" name="site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="dl-fale__send" type="submit">Enviar</button>
+<p class="dl-fale__status" role="status" aria-live="polite"></p>
+</form>
+<script>
+(function(){
+  /* Sends the form without leaving the page; without JS the server redirects back. */
+  var form=document.querySelector('.dl-fale__form');
+  if(!form||!window.fetch)return;
+  var status=form.querySelector('.dl-fale__status'),btn=form.querySelector('.dl-fale__send');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();btn.disabled=true;status.textContent='';
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'X-Requested-With':'XMLHttpRequest'}})
+      .then(function(r){return r.text();})
+      .then(function(html){
+        var box=document.createElement('div');box.innerHTML=html;
+        var err=box.querySelector('.et_pb_contact_error_text');
+        status.textContent=(err||box).textContent.trim();
+        status.classList.toggle('is-erro',!!err);
+        if(!err)form.reset();
+      })
+      .catch(function(){status.textContent='Não consegui enviar agora. Tente pelo WhatsApp.';status.classList.add('is-erro');})
+      .then(function(){btn.disabled=false;});
+  });
+})();
+</script>
+</div>
+</div>
+</section>
+<style>
+.dl-fale,.dl-fale *{box-sizing:border-box;}
+.dl-fale{width:100%;padding:64px 24px 72px;background:#fdf0f0;color:#4a3c3c;font-family:"Plus Jakarta Sans",Helvetica,Arial,sans-serif;text-align:left;}
+.dl-fale p{margin:0;padding:0;}
+.dl-fale__wrap{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:56px;}
+.dl-fale__title{margin:0 0 16px !important;padding:0 !important;color:#500303 !important;font-family:"Cormorant Garamond",Georgia,serif !important;font-weight:600 !important;font-size:clamp(1.75rem,4.4vw,2.35rem) !important;line-height:1.1 !important;letter-spacing:-.005em !important;text-wrap:balance;}
+p.dl-fale__sub{max-width:40ch;margin:0 0 28px !important;font-size:1.02rem !important;line-height:1.6 !important;color:#4a3c3c !important;}
+.dl-fale__btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:340px;min-height:56px;margin-top:8px;padding:16px 32px;border-radius:999px;background:#500303;color:#fff !important;text-decoration:none;font-weight:700;font-size:1.08rem;box-shadow:0 16px 32px -16px rgba(80,3,3,.75);transition:transform .2s ease,background .2s ease;}
+.dl-fale__btn:hover{background:#620303;transform:translateY(-2px);}
+.dl-fale__btn:focus-visible{outline:3px solid #620303;outline-offset:3px;}
+.dl-fale__btn-ico{display:inline-flex;}
+.dl-fale__form{display:grid;gap:8px;max-width:560px;}
+.dl-fale__label{margin-top:12px;font-size:.92rem;font-weight:600;color:#500303;}
+.dl-fale__label:first-child{margin-top:0;}
+.dl-fale__input{width:100% !important;padding:14px 16px !important;min-height:52px;border:1px solid rgba(80,3,3,.22);border-radius:12px;background:#fff;font:inherit;font-size:1rem;color:#3a2a2a;transition:border-color .2s ease,box-shadow .2s ease;}
+.dl-fale__input:focus{outline:none;border-color:#620303;box-shadow:0 0 0 3px rgba(98,3,3,.14);}
+.dl-fale__msg{resize:vertical;min-height:132px;}
+.dl-fale__hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.dl-fale__send{justify-self:start;margin-top:20px;min-width:200px;min-height:52px;padding:14px 32px;border:0;border-radius:999px;background:#500303;color:#fff;font:inherit;font-weight:700;font-size:1.02rem;cursor:pointer;transition:background .2s ease,transform .2s ease;}
+.dl-fale__send:hover{background:#620303;transform:translateY(-2px);}
+.dl-fale__send:focus-visible{outline:3px solid #620303;outline-offset:3px;}
+.dl-fale__send:disabled{opacity:.6;cursor:wait;transform:none;}
+p.dl-fale__status{min-height:1.5em;margin-top:8px !important;font-weight:600;color:#1a5c35 !important;}
+p.dl-fale__status.is-erro{color:#9b1c1c !important;}
+.dl-fale--so-form .dl-fale__wrap{gap:0;}
+@media (prefers-reduced-motion:reduce){.dl-fale__btn,.dl-fale__send{transition:none;transform:none !important;}}
+@media (min-width:860px){
+.dl-fale{padding:88px 32px 96px;}
+.dl-fale__wrap{grid-template-columns:5fr 7fr;gap:80px;align-items:start;}
+.dl-fale--so-form .dl-fale__wrap{grid-template-columns:4fr 8fr;gap:80px;}
+}
+</style>

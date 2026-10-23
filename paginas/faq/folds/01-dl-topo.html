@@ -1,0 +1,30 @@
+<section class="dl-topo">
+<picture class="dl-topo__media">
+<source media="(max-width:800px)" srcset="https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-mobile-v2.webp">
+<img src="https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-web-v2.webp" alt="" width="2550" height="700" fetchpriority="high">
+</picture>
+<div class="dl-topo__in">
+<p class="dl-topo__eyebrow">Daniela Lefebvre</p>
+<h1 class="dl-topo__title">Dúvidas Frequentes</h1>
+<p class="dl-topo__sub">Tire aqui suas dúvidas e caso ainda as possua, preencha o formulário!</p>
+</div>
+</section>
+<style>
+.dl-topo,.dl-topo *{box-sizing:border-box;}
+.dl-topo{position:relative;display:flex;align-items:center;min-height:min(78vh,700px);overflow:hidden;background:#e9e5df;font-family:"Plus Jakarta Sans",Helvetica,Arial,sans-serif;text-align:left;}
+.dl-topo__media,.dl-topo__media img{position:absolute;inset:0;width:100%;height:100%;}
+.dl-topo__media img{object-fit:cover;object-position:70% center;}
+.dl-topo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff8f1 0%,rgba(255,248,241,.97) 36%,rgba(246,239,229,.6) 52%,transparent 70%);}
+.dl-topo__in{position:relative;z-index:2;width:100%;max-width:calc(1120px + 12vw);margin:0 auto;padding:140px 6vw 72px;}
+p.dl-topo__eyebrow{display:flex;align-items:center;gap:12px;margin:0 !important;padding:0 !important;font-size:.8rem !important;font-weight:700 !important;letter-spacing:.16em;text-transform:uppercase;color:#620303 !important;line-height:1.4 !important;}
+.dl-topo__eyebrow::before{content:"";width:8px;height:8px;background:#620303;transform:rotate(45deg);}
+.dl-topo__title{max-width:9ch;margin:18px 0 20px !important;padding:0 !important;font-family:"Cormorant Garamond",Georgia,serif !important;font-weight:600 !important;font-size:clamp(3.4rem,8vw,6.2rem) !important;line-height:.92 !important;letter-spacing:-.02em !important;color:#500303 !important;}
+p.dl-topo__sub{max-width:34ch;margin:0 !important;padding:0 !important;font-size:1.15rem !important;line-height:1.6 !important;color:#4a3c3c !important;}
+@media (max-width:800px){
+.dl-topo{min-height:88svh;align-items:flex-end;}
+.dl-topo__media img{object-position:center top;}
+.dl-topo::after{background:linear-gradient(180deg,transparent 30%,rgba(255,248,241,.85) 58%,#fff8f1 72%);}
+.dl-topo__in{padding:0 20px 48px;}
+.dl-topo__title{font-size:clamp(2.9rem,13vw,3.6rem) !important;}
+}
+</style>
