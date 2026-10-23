@@ -14,7 +14,7 @@ jobs:
         with:
           fetch-depth: 2
       - run: python3 build.py
-      - name: upload to HostGator (one sftp connection: the host blocks bursts)
+      - name: upload to HostGator in one sftp connection (the host blocks bursts)
         env:
           KEY: ${{ secrets.SFTP_KEY }}
           KNOWN: ${{ secrets.SFTP_KNOWN_HOSTS }}
