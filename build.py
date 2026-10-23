@@ -133,8 +133,8 @@ def from_field(value, plain):
 
 def fold_label(fold_html, fallback):
     m = re.search(r"<h[1-3][^>]*>(.*?)</h[1-3]>", fold_html, re.S)
-    text = H.unescape(re.sub(r"<[^>]+>|\s+", " ", m.group(1))).strip() if m else ""
-    return text[:40] or fallback
+    text = " ".join(H.unescape(re.sub(r"<[^>]+>", " ", m.group(1))).split()) if m else ""
+    return short(text, 40) if text else fallback
 
 
 def short(text, n=48):
@@ -155,6 +155,8 @@ def extract():
     if not site.exists():
         site.write_text(json.dumps({"prazo": "3 dias úteis"}, ensure_ascii=False, indent=1), encoding="utf-8")
     for page, (_, label) in PAGES.items():
+        path = ROOT / "conteudo" / f"{page}.json"
+        saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}  # phone edits always win
         content, fields = {}, []
         for fold in folds(page):
             src = fold.read_text(encoding="utf-8")
@@ -170,10 +172,10 @@ def extract():
                 sub.append({"name": f"l{j}", "label": "🔗 link: " + short(to_field(src[n.start_end:n.end_start]) or n.attrs["href"], 36),
                             "widget": "string"})
             if sub:
-                content[key] = values
-                fields.append({"name": key, "label": fold_label(src, fold.stem[3:]), "widget": "object",
+                content[key] = {**values, **{k: v for k, v in saved.get(key, {}).items() if k in values}}
+                fields.append({"name": key, "label": f"{len(fields) + 1} · " + fold_label(src, fold.stem[3:]), "widget": "object",
                                "collapsed": True, "fields": sub})
-        (ROOT / "conteudo" / f"{page}.json").write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
+        path.write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
         files.append({"name": page, "label": label, "file": f"conteudo/{page}.json", "fields": fields})
     config = {
         "backend": {"name": "github", "repo": "rodrigop182/dani-site", "branch": "main",

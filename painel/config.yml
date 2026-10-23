@@ -36,7 +36,7 @@
      "fields": [
       {
        "name": "d01",
-       "label": "Mapa  Kármico",
+       "label": "1 · Mapa Kármico",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -69,7 +69,7 @@
       },
       {
        "name": "d02",
-       "label": "O que é o Mapa Kármico?",
+       "label": "2 · O que é o Mapa Kármico?",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -182,7 +182,7 @@
       },
       {
        "name": "d03",
-       "label": "Investimento",
+       "label": "3 · Investimento",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -260,7 +260,7 @@
       },
       {
        "name": "d04",
-       "label": "Como você recebe seu Mapa Kármico",
+       "label": "4 · Como você recebe seu Mapa Kármico",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -283,7 +283,7 @@
       },
       {
        "name": "d05",
-       "label": "A história que deu origem à  minha missã",
+       "label": "5 · A história que deu origem à minha missão",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -356,7 +356,7 @@
       },
       {
        "name": "d06",
-       "label": "Depoimentos sobre o Mapa",
+       "label": "6 · Depoimentos sobre o Mapa",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -374,7 +374,7 @@
       },
       {
        "name": "d07",
-       "label": "Perguntas frequentes",
+       "label": "7 · Perguntas frequentes",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -592,7 +592,7 @@
       },
       {
        "name": "d08",
-       "label": "Ficou com mais alguma dúvida?",
+       "label": "8 · Ficou com mais alguma dúvida?",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -632,7 +632,7 @@
      "fields": [
       {
        "name": "d01",
-       "label": "Sua alma carrega uma história única. Seu",
+       "label": "1 · Sua alma carrega uma história única. Se…",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -670,7 +670,7 @@
       },
       {
        "name": "d02",
-       "label": "O que é o Mapa Kármico?",
+       "label": "2 · O que é o Mapa Kármico?",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -698,7 +698,7 @@
       },
       {
        "name": "d03",
-       "label": "O que você descobre no seu Mapa Kármico",
+       "label": "3 · O que você descobre no seu Mapa Kármico",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -811,7 +811,7 @@
       },
       {
        "name": "d04",
-       "label": "Ao longo da leitura, você entende:",
+       "label": "4 · Ao longo da leitura, você entende:",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -864,7 +864,7 @@
       },
       {
        "name": "d05",
-       "label": "Como funciona",
+       "label": "5 · Como funciona",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -912,7 +912,7 @@
       },
       {
        "name": "d06",
-       "label": "Investimento",
+       "label": "6 · Investimento",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1005,7 +1005,7 @@
       },
       {
        "name": "d07",
-       "label": "Como você recebe seu Mapa Kármico",
+       "label": "7 · Como você recebe seu Mapa Kármico",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1028,7 +1028,7 @@
       },
       {
        "name": "d08",
-       "label": "Depoimentos sobre o Mapa",
+       "label": "8 · Depoimentos sobre o Mapa",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1051,7 +1051,7 @@
       },
       {
        "name": "d09",
-       "label": "A história que deu origem à  minha missã",
+       "label": "9 · A história que deu origem à minha missão",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1124,7 +1124,7 @@
       },
       {
        "name": "d10",
-       "label": "Perguntas frequentes",
+       "label": "10 · Perguntas frequentes",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1357,7 +1357,7 @@
       },
       {
        "name": "d11",
-       "label": "Ficou com mais alguma dúvida?",
+       "label": "11 · Ficou com mais alguma dúvida?",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1397,7 +1397,7 @@
      "fields": [
       {
        "name": "d01",
-       "label": "Mapa  Kármico",
+       "label": "1 · Mapa Kármico",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1430,7 +1430,7 @@
       },
       {
        "name": "d02",
-       "label": "A história que deu origem à  minha missã",
+       "label": "2 · A história que deu origem à minha missão",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1503,7 +1503,7 @@
       },
       {
        "name": "d03",
-       "label": "Meu Feed Instagram",
+       "label": "3 · Meu Feed Instagram",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1571,7 +1571,7 @@
       },
       {
        "name": "d04",
-       "label": "Depoimentos sobre o Mapa",
+       "label": "4 · Depoimentos sobre o Mapa",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1594,7 +1594,7 @@
       },
       {
        "name": "d05",
-       "label": "Perguntas Frequentes (F.A.Q.)",
+       "label": "5 · Perguntas Frequentes (F.A.Q.)",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1677,7 +1677,7 @@
       },
       {
        "name": "d06",
-       "label": "Formulário de Contato",
+       "label": "6 · Formulário de Contato",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1702,7 +1702,7 @@
      "fields": [
       {
        "name": "d01",
-       "label": "Dúvidas Frequentes",
+       "label": "1 · Dúvidas Frequentes",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1725,7 +1725,7 @@
       },
       {
        "name": "d02",
-       "label": "Perguntas Frequentes (F.A.Q.)",
+       "label": "2 · Perguntas Frequentes (F.A.Q.)",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1818,7 +1818,7 @@
       },
       {
        "name": "d03",
-       "label": "Fale conosco através do WhatsApp",
+       "label": "3 · Fale conosco através do WhatsApp",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1858,7 +1858,7 @@
      "fields": [
       {
        "name": "d01",
-       "label": "Contato",
+       "label": "1 · Contato",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1881,7 +1881,7 @@
       },
       {
        "name": "d02",
-       "label": "Atendimento",
+       "label": "2 · Atendimento",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1944,7 +1944,7 @@
       },
       {
        "name": "d03",
-       "label": "Ou preencha o formulário de contato",
+       "label": "3 · Ou preencha o formulário de contato",
        "widget": "object",
        "collapsed": true,
        "fields": [
