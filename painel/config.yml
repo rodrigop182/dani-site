@@ -41,29 +41,41 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td8b014",
          "label": "Daniela Lefebvre",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t1ce18a",
          "label": "MapaKármico",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "t92933f",
          "label": "Tome decisões mais certeiras, melhore seus rela…",
          "widget": "text"
         },
         {
-         "name": "t3",
+         "name": "t0be630",
          "label": "Quero meu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l6a3acd",
          "label": "🔗 link: Quero meu Mapa Kármico",
          "widget": "string"
+        },
+        {
+         "name": "i7f891b",
+         "label": "🖼 dani-banner-organico-mobile-v2.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i09a32a",
+         "label": "🖼 dani-banner-organico-web-v2.webp",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -74,107 +86,107 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "ta71710",
          "label": "Sua vida não começou nesta vida.",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t422f94",
          "label": "Te conto o que você traz de outras encarnações…",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "ta22f15",
          "label": "Análise feita por mãos humanas",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "tf99f59",
          "label": "O que é o Mapa Kármico?",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "t67d5a4",
          "label": "Através do mapa kármico você vai saber quais sã…",
          "widget": "text"
         },
         {
-         "name": "t5",
+         "name": "tb8893d",
          "label": "O mapa é um GPS, que te diz qual é o melhor cam…",
          "widget": "text"
         },
         {
-         "name": "t6",
+         "name": "tdf5a1c",
          "label": "A análise personalizada é completa e aborda tod…",
          "widget": "text"
         },
         {
-         "name": "t7",
+         "name": "tff3b56",
          "label": "Além disso, estaremos à disposição a qualquer t…",
          "widget": "text"
         },
         {
-         "name": "t8",
+         "name": "t8d1327",
          "label": "Você poderá recebê-lo diretamente em seu e-mail…",
          "widget": "text"
         },
         {
-         "name": "t9",
+         "name": "t70049e",
          "label": "O Mapa auxiliará você a:",
          "widget": "string"
         },
         {
-         "name": "t10",
+         "name": "tdb93ed",
          "label": "Tomar decisões mais acertadas",
          "widget": "string"
         },
         {
-         "name": "t11",
+         "name": "t2436ed",
          "label": "Melhorar seus relacionamentos",
          "widget": "string"
         },
         {
-         "name": "t12",
+         "name": "ta312eb",
          "label": "Atrair oportunidades valiosas na vida",
          "widget": "string"
         },
         {
-         "name": "t13",
+         "name": "t01c8da",
          "label": "Você vai saber sua missão, seu karma e como se…",
          "widget": "text"
         },
         {
-         "name": "t14",
+         "name": "t80efe3",
          "label": "Bônus ExclusivoCódigo da Prosperidade",
          "widget": "string"
         },
         {
-         "name": "t15",
+         "name": "t7adc58",
          "label": "Sessão Guiada para Desbloqueio da Prosperidade",
          "widget": "string"
         },
         {
-         "name": "t16",
+         "name": "ta75c34",
          "label": "R$ 200,00",
          "widget": "string"
         },
         {
-         "name": "t17",
+         "name": "t9a72ea",
          "label": "R$ 0,00",
          "widget": "string"
         },
         {
-         "name": "t18",
+         "name": "t06ec0a",
          "label": "Puxão Energético do Dinheiro",
          "widget": "string"
         },
         {
-         "name": "t19",
+         "name": "tbce57d",
          "label": "R$ 100,00",
          "widget": "string"
         },
         {
-         "name": "t20",
+         "name": "t9a72ea_2",
          "label": "R$ 0,00",
          "widget": "string"
         }
@@ -187,72 +199,72 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td4c1c0",
          "label": "Investimento",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t60ee9b",
          "label": "R$250,00",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "t7ab5b3",
          "label": "46% Off",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "t34b983",
          "label": "Por:",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "t2be613",
          "label": "12X R$13,86",
          "widget": "string"
         },
         {
-         "name": "t5",
+         "name": "tee90e3",
          "label": "ou R$134,00 à vista",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "t44e5e9",
          "label": "CompraSegura",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "t135c16",
          "label": "SatisfaçãoGarantida",
          "widget": "string"
         },
         {
-         "name": "t8",
+         "name": "t621917",
          "label": "PrivacidadeProtegida",
          "widget": "string"
         },
         {
-         "name": "t9",
+         "name": "t52f3f4",
          "label": "Após a compra, envie seu nome completo de batis…",
          "widget": "text"
         },
         {
-         "name": "t10",
+         "name": "te926fe",
          "label": "Quero meu Mapa",
          "widget": "string"
         },
         {
-         "name": "t11",
+         "name": "tb336fc",
          "label": "WhatsApp",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l627298",
          "label": "🔗 link: Quero meu Mapa",
          "widget": "string"
         },
         {
-         "name": "l1",
+         "name": "l6fd24d",
          "label": "🔗 link: WhatsApp",
          "widget": "string"
         }
@@ -265,17 +277,17 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "t499245",
          "label": "Em 1 minuto",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "tef3b72",
          "label": "Como você recebe seu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "te9c4dc",
          "label": "A Dani explica como a sua leitura chega até voc…",
          "widget": "text"
         }
@@ -288,69 +300,75 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "ta58b4b",
          "label": "A história que deu origem à minha missão",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t0a8e0b",
          "label": "Quem me vê hoje não imagina tudo o que vivi par…",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tfa846e",
          "label": "Antes de conhecer o estudo das vidas passadas,…",
          "widget": "text"
         },
         {
-         "name": "t3",
+         "name": "t472d46",
          "label": "Decidi então não aceitar mais a escassez como d…",
          "widget": "text"
         },
         {
-         "name": "t4",
+         "name": "td4adfb",
          "label": "Precisava entender por que algumas pessoas pros…",
          "widget": "text"
         },
         {
-         "name": "t5",
+         "name": "t88d505",
          "label": "A resposta veio no meu próprio Mapa Kármico.",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "te49d74",
          "label": "Finalmente minha vida fez sentido.",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "tf8d917",
          "label": "Descobri quem eu realmente sou e minha missão,…",
          "widget": "text"
         },
         {
-         "name": "t8",
+         "name": "tabb2bc",
          "label": "Hoje sou especialista em Vidas Passadas e Leitu…",
          "widget": "text"
         },
         {
-         "name": "t9",
+         "name": "t600b0c",
          "label": "Não vendo promessas vazias.",
          "widget": "string"
         },
         {
-         "name": "t10",
+         "name": "t21ba53",
          "label": "Entrego uma leitura individual que revela a ori…",
          "widget": "text"
         },
         {
-         "name": "t11",
+         "name": "t997ee0",
          "label": "Compartilho minha história não para comparar do…",
          "widget": "text"
         },
         {
-         "name": "t12",
+         "name": "t93e956",
          "label": "Hoje, tenho a honra de ajudar você a encontrar…",
          "widget": "string"
+        },
+        {
+         "name": "i6fe1b8",
+         "label": "🖼 Daniela Lefebvre sentada em uma poltron…",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -361,12 +379,12 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tca8579",
          "label": "Depoimentos sobre o Mapa",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "tbadb3d",
          "label": "Toque em um depoimento para ampliar e ler",
          "widget": "string"
         }
@@ -379,214 +397,29 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "perguntas",
+         "label": "Perguntas (toque em + pra adicionar, arraste pra reordenar)",
+         "widget": "list",
+         "summary": "{{fields.pergunta}}",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "pergunta",
+           "label": "Pergunta",
+           "widget": "string"
+          },
+          {
+           "name": "resposta",
+           "label": "Resposta",
+           "widget": "markdown",
+           "editor_components": []
+          }
+         ]
+        },
+        {
+         "name": "t7231a3",
          "label": "Perguntas frequentes",
          "widget": "string"
-        },
-        {
-         "name": "t1",
-         "label": "Qual a ferramenta usada para fazer o mapa?",
-         "widget": "string"
-        },
-        {
-         "name": "t2",
-         "label": "O Mapa Kármico é elaborado com base na Numerolo…",
-         "widget": "text"
-        },
-        {
-         "name": "t3",
-         "label": "É igual ao mapa numerológico normal?",
-         "widget": "string"
-        },
-        {
-         "name": "t4",
-         "label": "O mapa numerológico kármico é completamente dif…",
-         "widget": "text"
-        },
-        {
-         "name": "t5",
-         "label": "Qual será o tempo de entrega?",
-         "widget": "string"
-        },
-        {
-         "name": "t6",
-         "label": "{prazo}.",
-         "widget": "string"
-        },
-        {
-         "name": "t7",
-         "label": "Posso pedir para outra pessoa?",
-         "widget": "string"
-        },
-        {
-         "name": "t8",
-         "label": "Pode, basta saber o nome de batismo e data de n…",
-         "widget": "string"
-        },
-        {
-         "name": "t9",
-         "label": "O que vem no mapa kármico?",
-         "widget": "string"
-        },
-        {
-         "name": "t10",
-         "label": "Ano de desencarne na encarnação anterior",
-         "widget": "string"
-        },
-        {
-         "name": "t11",
-         "label": "Continente e país da encarnação anterior",
-         "widget": "string"
-        },
-        {
-         "name": "t12",
-         "label": "Cor de aura de personalidade da última e atual…",
-         "widget": "string"
-        },
-        {
-         "name": "t13",
-         "label": "Votos Kármicos e como quebrá-los",
-         "widget": "string"
-        },
-        {
-         "name": "t14",
-         "label": "Idade de libertação do karma",
-         "widget": "string"
-        },
-        {
-         "name": "t15",
-         "label": "Profissão da encarnação anterior",
-         "widget": "string"
-        },
-        {
-         "name": "t16",
-         "label": "Marca Kármica",
-         "widget": "string"
-        },
-        {
-         "name": "t17",
-         "label": "Missão encarnatória",
-         "widget": "string"
-        },
-        {
-         "name": "t18",
-         "label": "Aprendizado encarnatório",
-         "widget": "string"
-        },
-        {
-         "name": "t19",
-         "label": "Identificação de sombras",
-         "widget": "string"
-        },
-        {
-         "name": "t20",
-         "label": "Cores que ajudam no aprendizado encarnatório",
-         "widget": "string"
-        },
-        {
-         "name": "t21",
-         "label": "Cores que ajudam nas sombras",
-         "widget": "string"
-        },
-        {
-         "name": "t22",
-         "label": "Karma amoroso e como se libertar dele",
-         "widget": "string"
-        },
-        {
-         "name": "t23",
-         "label": "Provações",
-         "widget": "string"
-        },
-        {
-         "name": "t24",
-         "label": "Tipo de reencarnação",
-         "widget": "string"
-        },
-        {
-         "name": "t25",
-         "label": "Arcano pessoal",
-         "widget": "string"
-        },
-        {
-         "name": "t26",
-         "label": "Seu(s) Karma(s) e como se libertar",
-         "widget": "string"
-        },
-        {
-         "name": "t27",
-         "label": "É como o mapa astral?",
-         "widget": "string"
-        },
-        {
-         "name": "t28",
-         "label": "Não, pois a base do mapa karmico não é a astrol…",
-         "widget": "text"
-        },
-        {
-         "name": "t29",
-         "label": "Além disso o mapa karmico é ainda mais esclarec…",
-         "widget": "text"
-        },
-        {
-         "name": "t30",
-         "label": "Quantas páginas tem o Mapa Kármico?",
-         "widget": "string"
-        },
-        {
-         "name": "t31",
-         "label": "Mais de 10 páginas de informações valiosas.",
-         "widget": "string"
-        },
-        {
-         "name": "t32",
-         "label": "Como receberei meu mapa?",
-         "widget": "string"
-        },
-        {
-         "name": "t33",
-         "label": "Você pode receber o mapa através do seu whatsap…",
-         "widget": "text"
-        },
-        {
-         "name": "t34",
-         "label": "Poderá ser lido no seu computador, telefone ou…",
-         "widget": "text"
-        },
-        {
-         "name": "t35",
-         "label": "Como receberei meu bônus?",
-         "widget": "string"
-        },
-        {
-         "name": "t36",
-         "label": "Seu bônus será enviado no momento em que você e…",
-         "widget": "text"
-        },
-        {
-         "name": "t37",
-         "label": "O Mapa Kármico é gerado por um programa ou por…",
-         "widget": "text"
-        },
-        {
-         "name": "t38",
-         "label": "Não, cada Mapa é feito manualmente, com mãos e…",
-         "widget": "string"
-        },
-        {
-         "name": "t39",
-         "label": "A partir do seu nome completo de nascimento e d…",
-         "widget": "text"
-        },
-        {
-         "name": "t40",
-         "label": "Não existe um programa que gera o seu mapa, mui…",
-         "widget": "text"
-        },
-        {
-         "name": "t41",
-         "label": "Por isso, o Mapa Kármico não é um relatório aut…",
-         "widget": "text"
         }
        ]
       },
@@ -597,27 +430,27 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tf6c775",
          "label": "Ficou com mais alguma dúvida?",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t2eba3c",
          "label": "Fale conosco pelo WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tb336fc",
          "label": "WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "t67b252",
          "label": "A paz começa comigo",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "la78e98",
          "label": "🔗 link: WhatsApp",
          "widget": "string"
         }
@@ -637,34 +470,46 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td8b014",
          "label": "Daniela Lefebvre",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "tade50b",
          "label": "Sua alma carrega uma história única. Seu Mapa K…",
          "widget": "text"
         },
         {
-         "name": "t2",
+         "name": "t1e03b1",
          "label": "Saiba exatamente o que precisa ser resolvido pa…",
          "widget": "text"
         },
         {
-         "name": "t3",
+         "name": "t0be630",
          "label": "Quero meu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "t89e147",
          "label": "Mais de 5 mil mapas kármicos já entregues",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l6a3acd",
          "label": "🔗 link: Quero meu Mapa Kármico",
          "widget": "string"
+        },
+        {
+         "name": "i7f891b",
+         "label": "🖼 dani-banner-organico-mobile-v2.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i09a32a",
+         "label": "🖼 dani-banner-organico-web-v2.webp",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -675,22 +520,22 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tf99f59",
          "label": "O que é o Mapa Kármico?",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "tc074d5",
          "label": "O Mapa Kármico é uma leitura personalizada que…",
          "widget": "text"
         },
         {
-         "name": "t2",
+         "name": "tbeb6de",
          "label": "Você não recebe apenas um diagnóstico. Você rec…",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "tfa0e5d",
          "label": "Cada informação vem acompanhada da orientação n…",
          "widget": "text"
         }
@@ -703,109 +548,127 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tbf8d02",
          "label": "O que você descobre no seu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t3126e5",
          "label": "O que vem dentro do seu mapa",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tca73ab",
          "label": "I",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "tf5e196",
          "label": "Missão encarnatória.",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "te95267",
          "label": "II",
          "widget": "string"
         },
         {
-         "name": "t5",
+         "name": "t22d43d",
          "label": "Seu karma principal e como se libertar dele.",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "ta6178c",
          "label": "III",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "t7f2e1f",
          "label": "Seu karma amoroso e como encerrá-lo.",
          "widget": "string"
         },
         {
-         "name": "t8",
+         "name": "t932eaa",
          "label": "IV",
          "widget": "string"
         },
         {
-         "name": "t9",
+         "name": "t6dbc7a",
          "label": "Seus votos kármicos e como quebrá-los.",
          "widget": "string"
         },
         {
-         "name": "t10",
+         "name": "tc9ee56",
          "label": "V",
          "widget": "string"
         },
         {
-         "name": "t11",
+         "name": "t9e2f64",
          "label": "Os bloqueios que influenciam sua prosperidade.",
          "widget": "string"
         },
         {
-         "name": "t12",
+         "name": "t85ebe3",
          "label": "VI",
          "widget": "string"
         },
         {
-         "name": "t13",
+         "name": "t2abb94",
          "label": "Os padrões que se repetem nos relacionamentos.",
          "widget": "string"
         },
         {
-         "name": "t14",
+         "name": "t0ea48f",
          "label": "VII",
          "widget": "string"
         },
         {
-         "name": "t15",
+         "name": "te0baf7",
          "label": "Sua profissão em uma vida anterior.",
          "widget": "string"
         },
         {
-         "name": "t16",
+         "name": "t8985af",
          "label": "VIII",
          "widget": "string"
         },
         {
-         "name": "t17",
+         "name": "t0cf3c2",
          "label": "O país e o continente onde viveu.",
          "widget": "string"
         },
         {
-         "name": "t18",
+         "name": "tb04dce",
          "label": "IX",
          "widget": "string"
         },
         {
-         "name": "t19",
+         "name": "tb3f4f2",
          "label": "Outras informações importantes para compreender…",
          "widget": "text"
         },
         {
-         "name": "t20",
+         "name": "t5b2d80",
          "label": "Tudo explicado de forma clara, objetiva e perso…",
          "widget": "text"
+        },
+        {
+         "name": "ieace59",
+         "label": "🖼 mapa-votos-740.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "id58e3e",
+         "label": "🖼 mapa-dados-730.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i8c2339",
+         "label": "🖼 mapa-capa-690.webp",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -816,47 +679,47 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tafbb9d",
          "label": "Ao longo da leitura, você entende:",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t007dcd",
          "label": "O motivo de determinadas situações continuarem…",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "t8c197b",
          "label": "Quais questões pertencem ao seu karma.",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "tbd91fd",
          "label": "Como essas questões influenciam sua vida hoje.",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "tae07af",
          "label": "O que fazer para começar a se libertar desses p…",
          "widget": "string"
         },
         {
-         "name": "t5",
+         "name": "tfb3990",
          "label": "Como agir com mais segurança nas decisões impor…",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "t83b71c",
          "label": "Como construir relacionamentos mais equilibrado…",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "t829de2",
          "label": "Como abrir espaço para uma vida com mais prospe…",
          "widget": "string"
         },
         {
-         "name": "t8",
+         "name": "t58244e",
          "label": "Cada orientação é apresentada de forma simples,…",
          "widget": "text"
         }
@@ -869,42 +732,42 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "ta3a7b2",
          "label": "Como funciona",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t236283",
          "label": "Três passos, do pagamento à sua leitura em mãos.",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tbe0645",
          "label": "Envie seus dados",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "t2b9e8f",
          "label": "Após a compra, envie seu nome completo de batis…",
          "widget": "text"
         },
         {
-         "name": "t4",
+         "name": "t54cc9f",
          "label": "Receba seu mapa",
          "widget": "string"
         },
         {
-         "name": "t5",
+         "name": "tb8069f",
          "label": "Seu mapa é elaborado exclusivamente para você e…",
          "widget": "text"
         },
         {
-         "name": "t6",
+         "name": "t120cad",
          "label": "Tire suas dúvidas",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "t103d7f",
          "label": "Depois de receber sua leitura, você ainda pode…",
          "widget": "text"
         }
@@ -917,87 +780,87 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td4c1c0",
          "label": "Investimento",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t7adc58",
          "label": "Sessão Guiada para Desbloqueio da Prosperidade",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "ta75c34",
          "label": "R$ 200,00",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "t26f630",
          "label": "Grátis",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "t06ec0a",
          "label": "Puxão Energético do Dinheiro",
          "widget": "string"
         },
         {
-         "name": "t5",
+         "name": "tbce57d",
          "label": "R$ 100,00",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "t26f630_2",
          "label": "Grátis",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "tbfd13e",
          "label": "R$ 250,00",
          "widget": "string"
         },
         {
-         "name": "t8",
+         "name": "t5d1367",
          "label": "46% off",
          "widget": "string"
         },
         {
-         "name": "t9",
+         "name": "t34b983",
          "label": "Por:",
          "widget": "string"
         },
         {
-         "name": "t10",
+         "name": "t7ccf95",
          "label": "12x R$ 13,86",
          "widget": "string"
         },
         {
-         "name": "t11",
+         "name": "tc85ce6",
          "label": "ou R$ 134,00 à vista",
          "widget": "string"
         },
         {
-         "name": "t12",
+         "name": "t0be630",
          "label": "Quero meu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "t13",
+         "name": "t44e5e9",
          "label": "CompraSegura",
          "widget": "string"
         },
         {
-         "name": "t14",
+         "name": "tdf5f77",
          "label": "LeituraPersonalizada",
          "widget": "string"
         },
         {
-         "name": "t15",
+         "name": "t621917",
          "label": "PrivacidadeProtegida",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l304f30",
          "label": "🔗 link: Quero meu Mapa Kármico",
          "widget": "string"
         }
@@ -1010,17 +873,17 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "t499245",
          "label": "Em 1 minuto",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "tef3b72",
          "label": "Como você recebe seu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "te9c4dc",
          "label": "A Dani explica como a sua leitura chega até voc…",
          "widget": "text"
         }
@@ -1033,17 +896,17 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tca8579",
          "label": "Depoimentos sobre o Mapa",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t91107b",
          "label": "O que quem já fez o mapa está dizendo.",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tee09a8",
          "label": "Toque num depoimento para ampliar e ler",
          "widget": "string"
         }
@@ -1056,69 +919,75 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "ta58b4b",
          "label": "A história que deu origem à minha missão",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t0a8e0b",
          "label": "Quem me vê hoje não imagina tudo o que vivi par…",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tfa846e",
          "label": "Antes de conhecer o estudo das vidas passadas,…",
          "widget": "text"
         },
         {
-         "name": "t3",
+         "name": "t472d46",
          "label": "Decidi então não aceitar mais a escassez como d…",
          "widget": "text"
         },
         {
-         "name": "t4",
+         "name": "td4adfb",
          "label": "Precisava entender por que algumas pessoas pros…",
          "widget": "text"
         },
         {
-         "name": "t5",
+         "name": "t88d505",
          "label": "A resposta veio no meu próprio Mapa Kármico.",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "te49d74",
          "label": "Finalmente minha vida fez sentido.",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "tf8d917",
          "label": "Descobri quem eu realmente sou e minha missão,…",
          "widget": "text"
         },
         {
-         "name": "t8",
+         "name": "tabb2bc",
          "label": "Hoje sou especialista em Vidas Passadas e Leitu…",
          "widget": "text"
         },
         {
-         "name": "t9",
+         "name": "t600b0c",
          "label": "Não vendo promessas vazias.",
          "widget": "string"
         },
         {
-         "name": "t10",
+         "name": "t21ba53",
          "label": "Entrego uma leitura individual que revela a ori…",
          "widget": "text"
         },
         {
-         "name": "t11",
+         "name": "t997ee0",
          "label": "Compartilho minha história não para comparar do…",
          "widget": "text"
         },
         {
-         "name": "t12",
+         "name": "t93e956",
          "label": "Hoje, tenho a honra de ajudar você a encontrar…",
          "widget": "string"
+        },
+        {
+         "name": "i42da72",
+         "label": "🖼 Daniela Lefebvre sentada em um sofá, de…",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -1129,227 +998,42 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "perguntas",
+         "label": "Perguntas (toque em + pra adicionar, arraste pra reordenar)",
+         "widget": "list",
+         "summary": "{{fields.pergunta}}",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "pergunta",
+           "label": "Pergunta",
+           "widget": "string"
+          },
+          {
+           "name": "resposta",
+           "label": "Resposta",
+           "widget": "markdown",
+           "editor_components": []
+          }
+         ]
+        },
+        {
+         "name": "t7231a3",
          "label": "Perguntas frequentes",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t82db50",
          "label": "Cada dia sem compreender suas questões kármicas…",
          "widget": "text"
         },
         {
-         "name": "t2",
-         "label": "Qual a ferramenta usada para fazer o mapa?",
-         "widget": "string"
-        },
-        {
-         "name": "t3",
-         "label": "O Mapa Kármico é elaborado com base na Numerolo…",
-         "widget": "text"
-        },
-        {
-         "name": "t4",
-         "label": "É igual ao mapa numerológico normal?",
-         "widget": "string"
-        },
-        {
-         "name": "t5",
-         "label": "O mapa numerológico kármico é completamente dif…",
-         "widget": "text"
-        },
-        {
-         "name": "t6",
-         "label": "Qual será o tempo de entrega?",
-         "widget": "string"
-        },
-        {
-         "name": "t7",
-         "label": "{prazo}.",
-         "widget": "string"
-        },
-        {
-         "name": "t8",
-         "label": "Posso pedir para outra pessoa?",
-         "widget": "string"
-        },
-        {
-         "name": "t9",
-         "label": "Pode, basta saber o nome de batismo e data de n…",
-         "widget": "string"
-        },
-        {
-         "name": "t10",
-         "label": "O que vem no mapa kármico?",
-         "widget": "string"
-        },
-        {
-         "name": "t11",
-         "label": "Ano de desencarne na encarnação anterior",
-         "widget": "string"
-        },
-        {
-         "name": "t12",
-         "label": "Continente e país da encarnação anterior",
-         "widget": "string"
-        },
-        {
-         "name": "t13",
-         "label": "Cor de aura de personalidade da última e atual…",
-         "widget": "string"
-        },
-        {
-         "name": "t14",
-         "label": "Votos Kármicos e como quebrá-los",
-         "widget": "string"
-        },
-        {
-         "name": "t15",
-         "label": "Idade de libertação do karma",
-         "widget": "string"
-        },
-        {
-         "name": "t16",
-         "label": "Profissão da encarnação anterior",
-         "widget": "string"
-        },
-        {
-         "name": "t17",
-         "label": "Marca Kármica",
-         "widget": "string"
-        },
-        {
-         "name": "t18",
-         "label": "Missão encarnatória",
-         "widget": "string"
-        },
-        {
-         "name": "t19",
-         "label": "Aprendizado encarnatório",
-         "widget": "string"
-        },
-        {
-         "name": "t20",
-         "label": "Identificação de sombras",
-         "widget": "string"
-        },
-        {
-         "name": "t21",
-         "label": "Cores que ajudam no aprendizado encarnatório",
-         "widget": "string"
-        },
-        {
-         "name": "t22",
-         "label": "Cores que ajudam nas sombras",
-         "widget": "string"
-        },
-        {
-         "name": "t23",
-         "label": "Karma amoroso e como se libertar dele",
-         "widget": "string"
-        },
-        {
-         "name": "t24",
-         "label": "Provações",
-         "widget": "string"
-        },
-        {
-         "name": "t25",
-         "label": "Tipo de reencarnação",
-         "widget": "string"
-        },
-        {
-         "name": "t26",
-         "label": "Arcano pessoal",
-         "widget": "string"
-        },
-        {
-         "name": "t27",
-         "label": "Seu(s) Karma(s) e como se libertar",
-         "widget": "string"
-        },
-        {
-         "name": "t28",
-         "label": "É como o mapa astral?",
-         "widget": "string"
-        },
-        {
-         "name": "t29",
-         "label": "Não, pois a base do mapa karmico não é a astrol…",
-         "widget": "text"
-        },
-        {
-         "name": "t30",
-         "label": "Além disso o mapa karmico é ainda mais esclarec…",
-         "widget": "text"
-        },
-        {
-         "name": "t31",
-         "label": "Quantas páginas tem o Mapa Kármico?",
-         "widget": "string"
-        },
-        {
-         "name": "t32",
-         "label": "Mais de 10 páginas de informações valiosas.",
-         "widget": "string"
-        },
-        {
-         "name": "t33",
-         "label": "Como receberei meu mapa?",
-         "widget": "string"
-        },
-        {
-         "name": "t34",
-         "label": "Você pode receber o mapa através do seu whatsap…",
-         "widget": "text"
-        },
-        {
-         "name": "t35",
-         "label": "Poderá ser lido no seu computador, telefone ou…",
-         "widget": "text"
-        },
-        {
-         "name": "t36",
-         "label": "Como receberei meu bônus?",
-         "widget": "string"
-        },
-        {
-         "name": "t37",
-         "label": "Seu bônus será enviado no momento em que você e…",
-         "widget": "text"
-        },
-        {
-         "name": "t38",
-         "label": "O Mapa Kármico é gerado por um programa ou por…",
-         "widget": "text"
-        },
-        {
-         "name": "t39",
-         "label": "Não, cada Mapa é feito manualmente, com mãos e…",
-         "widget": "string"
-        },
-        {
-         "name": "t40",
-         "label": "A partir do seu nome completo de nascimento e d…",
-         "widget": "text"
-        },
-        {
-         "name": "t41",
-         "label": "Não existe um programa que gera o seu mapa, mui…",
-         "widget": "text"
-        },
-        {
-         "name": "t42",
-         "label": "Por isso, o Mapa Kármico não é um relatório aut…",
-         "widget": "text"
-        },
-        {
-         "name": "t43",
+         "name": "t0be630",
          "label": "Quero meu Mapa Kármico",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l169998",
          "label": "🔗 link: Quero meu Mapa Kármico",
          "widget": "string"
         }
@@ -1362,27 +1046,27 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tf6c775",
          "label": "Ficou com mais alguma dúvida?",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t2eba3c",
          "label": "Fale conosco pelo WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tffd2b1",
          "label": "Falar no WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "t67b252",
          "label": "A paz começa comigo",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "lefe7a3",
          "label": "🔗 link: Falar no WhatsApp",
          "widget": "string"
         }
@@ -1402,29 +1086,41 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td8b014",
          "label": "Daniela Lefebvre",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t1ce18a",
          "label": "MapaKármico",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "t7b5df3",
          "label": "Saiba quais caminhos percorrer para sua jornada…",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "ta919c8",
          "label": "Saiba mais",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l0f9776",
          "label": "🔗 link: Saiba mais",
          "widget": "string"
+        },
+        {
+         "name": "i7f891b",
+         "label": "🖼 dani-banner-organico-mobile-v2.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i09a32a",
+         "label": "🖼 dani-banner-organico-web-v2.webp",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -1435,69 +1131,75 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "ta58b4b",
          "label": "A história que deu origem à minha missão",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t0a8e0b",
          "label": "Quem me vê hoje não imagina tudo o que vivi par…",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tacdae1",
          "label": "Antes de conhecer o estudo das vidas passadas,…",
          "widget": "text"
         },
         {
-         "name": "t3",
+         "name": "t5b7d85",
          "label": "Decidi então não aceitar mais a escassez como d…",
          "widget": "text"
         },
         {
-         "name": "t4",
+         "name": "td4adfb",
          "label": "Precisava entender por que algumas pessoas pros…",
          "widget": "text"
         },
         {
-         "name": "t5",
+         "name": "t88d505",
          "label": "A resposta veio no meu próprio Mapa Kármico.",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "t2da3e2",
          "label": "Finalmente minha vida fez sentido.",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "tf8d917",
          "label": "Descobri quem eu realmente sou e minha missão,…",
          "widget": "text"
         },
         {
-         "name": "t8",
+         "name": "tabb2bc",
          "label": "Hoje sou especialista em Vidas Passadas e Leitu…",
          "widget": "text"
         },
         {
-         "name": "t9",
+         "name": "t1d72ce",
          "label": "Não vendo promessas vazias.",
          "widget": "string"
         },
         {
-         "name": "t10",
+         "name": "tb38c36",
          "label": "Entrego uma leitura individual que revela a ori…",
          "widget": "text"
         },
         {
-         "name": "t11",
+         "name": "t997ee0",
          "label": "Compartilho minha história não para comparar do…",
          "widget": "text"
         },
         {
-         "name": "t12",
+         "name": "t4bf0fc",
          "label": "Hoje, tenho a honra de ajudar você a encontrar…",
          "widget": "string"
+        },
+        {
+         "name": "i42da72",
+         "label": "🖼 Daniela Lefebvre sentada em um sofá, de…",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -1508,64 +1210,118 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "t086440",
          "label": "Meu Feed Instagram",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t1bec15",
          "label": "Me Siga no Instagram",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "lcb3168",
          "label": "🔗 link: Me Siga no Instagram",
          "widget": "string"
         },
         {
-         "name": "l1",
+         "name": "la35301",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l2",
+         "name": "l3cb49e",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l3",
+         "name": "l18026e",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l4",
+         "name": "l9720ea",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l5",
+         "name": "l9053a4",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l6",
+         "name": "l1c29f0",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l7",
+         "name": "l2b70f3",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l8",
+         "name": "ldbb50f",
          "label": "🔗 link: ",
          "widget": "string"
         },
         {
-         "name": "l9",
+         "name": "l97fbc5",
          "label": "🔗 link: ",
          "widget": "string"
+        },
+        {
+         "name": "i647a1d",
+         "label": "🖼 Uma das coisas que mais me incomoda qua…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i35ec55",
+         "label": "🖼 Minhas meninas florindo. A vida é prósp…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i59bf63",
+         "label": "🖼 Uma questão que começou em outra vida p…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "if0af22",
+         "label": "🖼 A pesquisa da Vanderbilt falava de uma…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i1a717b",
+         "label": "🖼 Uma história de outra vida não precisa…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "ied8f42",
+         "label": "🖼 O pior nem é encontrar a pessoa errada.…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i4f95e0",
+         "label": "🖼 Você não precisa esperar outra encarnaç…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "ic47ab7",
+         "label": "🖼 A vida mudou tanto desde aquela menina…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "ife3e00",
+         "label": "🖼 Fazia tempo que eu não atualizava os de…",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -1576,17 +1332,17 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tca8579",
          "label": "Depoimentos sobre o Mapa",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t91107b",
          "label": "O que quem já fez o mapa está dizendo.",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tee09a8",
          "label": "Toque num depoimento para ampliar e ler",
          "widget": "string"
         }
@@ -1599,77 +1355,37 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "perguntas",
+         "label": "Perguntas (toque em + pra adicionar, arraste pra reordenar)",
+         "widget": "list",
+         "summary": "{{fields.pergunta}}",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "pergunta",
+           "label": "Pergunta",
+           "widget": "string"
+          },
+          {
+           "name": "resposta",
+           "label": "Resposta",
+           "widget": "markdown",
+           "editor_components": []
+          }
+         ]
+        },
+        {
+         "name": "t36faeb",
          "label": "Perguntas Frequentes (F.A.Q.)",
          "widget": "string"
         },
         {
-         "name": "t1",
-         "label": "Quais horários?",
-         "widget": "string"
-        },
-        {
-         "name": "t2",
-         "label": "Segunda a sexta: 09h às 18h",
-         "widget": "string"
-        },
-        {
-         "name": "t3",
-         "label": "Como faço para agendar?",
-         "widget": "string"
-        },
-        {
-         "name": "t4",
-         "label": "Para contratar seu atendimento clique aqui e fa…",
-         "widget": "text"
-        },
-        {
-         "name": "t5",
-         "label": "Quais as formas de pagamento?",
-         "widget": "string"
-        },
-        {
-         "name": "t6",
-         "label": "PIX",
-         "widget": "string"
-        },
-        {
-         "name": "t7",
-         "label": "PicPay",
-         "widget": "string"
-        },
-        {
-         "name": "t8",
-         "label": "Mercado Pago",
-         "widget": "string"
-        },
-        {
-         "name": "t9",
-         "label": "Paypal",
-         "widget": "string"
-        },
-        {
-         "name": "t10",
-         "label": "Boleto",
-         "widget": "string"
-        },
-        {
-         "name": "t11",
-         "label": "Transferência",
-         "widget": "string"
-        },
-        {
-         "name": "t12",
+         "name": "tdf220d",
          "label": "Mais Perguntas",
          "widget": "string"
         },
         {
-         "name": "l0",
-         "label": "🔗 link: clique aqui",
-         "widget": "string"
-        },
-        {
-         "name": "l1",
+         "name": "lf87047",
          "label": "🔗 link: Mais Perguntas",
          "widget": "string"
         }
@@ -1682,12 +1398,12 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tb77342",
          "label": "Formulário de Contato",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "te300eb",
          "label": "Saiba mais sobre meus produtos!",
          "widget": "string"
         }
@@ -1707,19 +1423,31 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td8b014",
          "label": "Daniela Lefebvre",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t78867a",
          "label": "Dúvidas Frequentes",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tb097ed",
          "label": "Tire aqui suas dúvidas e caso ainda as possua,…",
          "widget": "string"
+        },
+        {
+         "name": "i7f891b",
+         "label": "🖼 dani-banner-organico-mobile-v2.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i09a32a",
+         "label": "🖼 dani-banner-organico-web-v2.webp",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -1730,88 +1458,28 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "perguntas",
+         "label": "Perguntas (toque em + pra adicionar, arraste pra reordenar)",
+         "widget": "list",
+         "summary": "{{fields.pergunta}}",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "pergunta",
+           "label": "Pergunta",
+           "widget": "string"
+          },
+          {
+           "name": "resposta",
+           "label": "Resposta",
+           "widget": "markdown",
+           "editor_components": []
+          }
+         ]
+        },
+        {
+         "name": "t36faeb",
          "label": "Perguntas Frequentes (F.A.Q.)",
-         "widget": "string"
-        },
-        {
-         "name": "t1",
-         "label": "Quais horários?",
-         "widget": "string"
-        },
-        {
-         "name": "t2",
-         "label": "Segunda a sexta: 09h às 18h",
-         "widget": "string"
-        },
-        {
-         "name": "t3",
-         "label": "Como faço para agendar?",
-         "widget": "string"
-        },
-        {
-         "name": "t4",
-         "label": "Para contratar seu atendimento clique aqui e fa…",
-         "widget": "text"
-        },
-        {
-         "name": "t5",
-         "label": "Quais as formas de pagamento?",
-         "widget": "string"
-        },
-        {
-         "name": "t6",
-         "label": "PIX",
-         "widget": "string"
-        },
-        {
-         "name": "t7",
-         "label": "PicPay",
-         "widget": "string"
-        },
-        {
-         "name": "t8",
-         "label": "Mercado Pago",
-         "widget": "string"
-        },
-        {
-         "name": "t9",
-         "label": "Paypal",
-         "widget": "string"
-        },
-        {
-         "name": "t10",
-         "label": "Boleto",
-         "widget": "string"
-        },
-        {
-         "name": "t11",
-         "label": "Transferência",
-         "widget": "string"
-        },
-        {
-         "name": "t12",
-         "label": "Em caso de devoluções",
-         "widget": "string"
-        },
-        {
-         "name": "t13",
-         "label": "Prazo de DESISTÊNCIA com REEMBOLSO do MAPA KÁRM…",
-         "widget": "string"
-        },
-        {
-         "name": "t14",
-         "label": "Em caso de urgências",
-         "widget": "string"
-        },
-        {
-         "name": "t15",
-         "label": "Caso você queira antecipação de qualquer um dos…",
-         "widget": "text"
-        },
-        {
-         "name": "l0",
-         "label": "🔗 link: clique aqui",
          "widget": "string"
         }
        ]
@@ -1823,27 +1491,27 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td5fed6",
          "label": "Fale conosco através do WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "tb336fc",
          "label": "WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "ta82ed3",
          "label": "Ou preencha o formulário de contato",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "ta965b8",
          "label": "Preencha o formulário para saber mais sobre nos…",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "ldfc71b",
          "label": "🔗 link: WhatsApp",
          "widget": "string"
         }
@@ -1863,19 +1531,31 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "td8b014",
          "label": "Daniela Lefebvre",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t56661c",
          "label": "Contato",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tb802a7",
          "label": "Entre em contato conosco através do formulário…",
          "widget": "text"
+        },
+        {
+         "name": "i7f891b",
+         "label": "🖼 dani-banner-organico-mobile-v2.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i09a32a",
+         "label": "🖼 dani-banner-organico-web-v2.webp",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -1886,57 +1566,57 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "tfff9ea",
          "label": "Atendimento",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "t5d68e6",
          "label": "Aqui você encontra minhas redes sociais!",
          "widget": "string"
         },
         {
-         "name": "t2",
+         "name": "tb336fc",
          "label": "WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t3",
+         "name": "td5fed6",
          "label": "Fale conosco através do WhatsApp",
          "widget": "string"
         },
         {
-         "name": "t4",
+         "name": "t5721bb",
          "label": "Instagram",
          "widget": "string"
         },
         {
-         "name": "t5",
+         "name": "tc599f1",
          "label": "@danielalefebvre_",
          "widget": "string"
         },
         {
-         "name": "t6",
+         "name": "tbb12e8",
          "label": "Threads",
          "widget": "string"
         },
         {
-         "name": "t7",
+         "name": "tc599f1_2",
          "label": "@danielalefebvre_",
          "widget": "string"
         },
         {
-         "name": "l0",
+         "name": "l9a046f",
          "label": "🔗 link: WhatsAppFale conosco através do Wha…",
          "widget": "string"
         },
         {
-         "name": "l1",
+         "name": "lbae5e1",
          "label": "🔗 link: Instagram@danielalefebvre_",
          "widget": "string"
         },
         {
-         "name": "l2",
+         "name": "l4310bd",
          "label": "🔗 link: Threads@danielalefebvre_",
          "widget": "string"
         }
@@ -1949,12 +1629,12 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t0",
+         "name": "ta82ed3",
          "label": "Ou preencha o formulário de contato",
          "widget": "string"
         },
         {
-         "name": "t1",
+         "name": "td96dd5",
          "label": "Saiba mais sobre os meus produtos!",
          "widget": "string"
         }

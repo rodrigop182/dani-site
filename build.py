@@ -95,7 +95,8 @@ def _styled_inside(node):
 
 def _collect(node, texts, links, skip=False):
     for child in node.children:
-        child_skip = skip or child.tag in SKIP or "aria-hidden" in child.attrs
+        child_skip = (skip or child.tag in SKIP or "aria-hidden" in child.attrs
+                      or "dl-faq__list" in child.attrs.get("class", ""))  # FAQ is edited as a list
         if child.tag == "a" and child.attrs.get("href", "").startswith(("http", "/", "mailto:", "tel:")) and not child_skip:
             links.append(child)
         if (not child_skip and child.end is not None and child.text and child.inline_only
@@ -146,6 +147,126 @@ def folds(page):
     return sorted((ROOT / "paginas" / page / "folds").glob("[0-9][0-9]-*.html"))
 
 
+def stable_keys(prefix, originals):
+    """Field names from the ORIGINAL text, not the position: a layout change can orphan an edit, never misplace it."""
+    keys, seen = [], {}
+    for o in originals:
+        k = prefix + hashlib.sha1(o.encode("utf-8")).hexdigest()[:6]
+        seen[k] = seen.get(k, 0) + 1
+        keys.append(k if seen[k] == 1 else f"{k}_{seen[k]}")
+    return keys
+
+
+# ---------- FAQ as a list (add / remove / reorder questions) ----------
+
+FAQ_ITEM = """      <details class="dl-faq__item" name="dlfaq"{open}>
+        <summary class="dl-faq__q">
+          <span class="dl-faq__num">{num:02d}</span>
+          <span class="dl-faq__pergunta">{q}</span>
+          <span class="dl-faq__ico" aria-hidden="true"></span>
+        </summary>
+        <div class="dl-faq__a"><div class="dl-faq__a-in">
+          {a}
+        </div></div>
+      </details>
+"""
+
+
+def _by_class(node, cls):
+    for child in node.children:
+        if cls in child.attrs.get("class", "").split():
+            yield child
+        yield from _by_class(child, cls)
+
+
+def faq_list(fold_html):
+    """(list node, [(question, answer markdown)]) or (None, [])."""
+    walker = Walker(fold_html)
+    walker.feed(fold_html)
+    walker.close()
+    box = next(_by_class(walker.root, "dl-faq__list"), None)
+    if box is None:
+        return None, []
+    items = []
+    for d in _by_class(box, "dl-faq__item"):
+        q = next(_by_class(d, "dl-faq__pergunta"))
+        a = next(_by_class(d, "dl-faq__a-in"))
+        items.append({"pergunta": to_field(fold_html[q.start_end:q.end_start]),
+                      "resposta": html_to_md(fold_html[a.start_end:a.end_start])})
+    return box, items
+
+
+def html_to_md(h):
+    h = PRAZO_SPAN.sub(PRAZO_TOKEN, h)
+    h = re.sub(r'<a\s[^>]*href="([^"]*)"[^>]*>(.*?)</a>', r"[\2](\1)", h, flags=re.S)
+    h = re.sub(r"</?(?:strong|b)(?:\s[^>]*)?>", "**", h)
+    h = re.sub(r"</?(?:em|i)(?:\s[^>]*)?>", "*", h)
+    h = re.sub(r"<li(?:\s[^>]*)?>\s*", "\n- ", h)
+    h = re.sub(r"<br\s*/?>", "  \n", h)
+    h = re.sub(r"</(?:p|ul|ol)>", "\n\n", h)
+    h = re.sub(r"<[^>]+>", "", h)
+    lines = [line.strip() for line in H.unescape(h).splitlines()]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
+def answer_html(md):
+    """Markdown from the panel -> the same markup the original answers use (list class, link style)."""
+    import markdown
+    out = markdown.markdown(md or "")
+    out = out.replace("<ul>", '<ul class="dl-faq__itens">')
+    out = out.replace("<a href=", '<a style="color:#620303;font-weight:600;text-decoration:underline;" href=')
+    return out.replace(PRAZO_TOKEN, "<span data-prazo></span>")
+
+
+def render_faq(items):
+    html_items = [FAQ_ITEM.format(open=" open" if i == 0 else "", num=i + 1, q=H.escape(it["pergunta"].strip(), quote=False),
+                                  a=answer_html(it.get("resposta")))
+                  for i, it in enumerate(items) if it.get("pergunta", "").strip()]
+    half = (len(html_items) + 1) // 2
+    cols = ["".join(html_items[:half]), "".join(html_items[half:])]
+    return ('<div class="dl-faq__list">\n\n      <div class="dl-faq__col">\n' + cols[0]
+            + '      </div>\n\n      <div class="dl-faq__col">\n' + cols[1] + "      </div>\n\n    </div>")
+
+
+# ---------- images (swap a photo from the phone; uploads get resized to webp) ----------
+
+IMG_URL = re.compile(r'(?:src|srcset)="([^" ,]+\.(?:webp|jpe?g|png|avif))[^"]*"|url\(["\']?([^"\')]+\.(?:webp|jpe?g|png|avif))["\']?\)', re.I)
+
+
+def images(fold_html):
+    """Distinct photo URLs of a fold, in order. Testimonial folds build their zoom URLs in JS: left out."""
+    if "SHOTS" in fold_html:
+        return []
+    seen = []
+    for m in IMG_URL.finditer(fold_html):
+        url = m.group(1) or m.group(2)
+        if url not in seen and "/favicon" not in url:
+            seen.append(url)
+    return seen
+
+
+def image_label(fold_html, url):
+    m = re.search(r'<img[^>]*src="' + re.escape(url) + r'"[^>]*alt="([^"]+)"', fold_html)
+    return "🖼 " + short(H.unescape(m.group(1)) if m else url.rsplit("/", 1)[-1], 40)
+
+
+def optimize(url):
+    """Photo uploaded in the panel (assets/painel/x.jpg) -> out/painel-img/x.webp, max 1920px wide."""
+    if not url.startswith("/_site/assets/painel/"):
+        return url
+    from PIL import Image
+    src = ROOT / "assets" / "painel" / url.rsplit("/", 1)[-1]
+    if not src.exists():
+        raise SystemExit(f"imagem nao encontrada no repo: {src.name}")
+    dest = OUT / "painel-img" / (src.stem + ".webp")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    im = Image.open(src)
+    im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
+    im.thumbnail((1920, 4000))
+    im.save(dest, "WEBP", quality=82, method=6)
+    return f"/_site/assets/painel/{dest.name}"
+
+
 # ---------- extract: folds -> conteudo/*.json + painel/config.yml ----------
 
 def extract():
@@ -163,14 +284,27 @@ def extract():
             texts, links = find(src)
             key = "d" + fold.name[:2]
             values, sub = {}, []
+            tk = stable_keys("t", [to_field(src[n.start_end:n.end_start]) for n in texts])
+            lk = stable_keys("l", [n.attrs["href"] + src[n.start_end:n.end_start] for n in links])
             for i, n in enumerate(texts):
                 v = to_field(src[n.start_end:n.end_start])
-                values[f"t{i}"] = v
-                sub.append({"name": f"t{i}", "label": short(v), "widget": "text" if len(v) > 70 else "string"})
+                values[tk[i]] = v
+                sub.append({"name": tk[i], "label": short(v), "widget": "text" if len(v) > 70 else "string"})
             for j, n in enumerate(links):
-                values[f"l{j}"] = n.attrs["href"]
-                sub.append({"name": f"l{j}", "label": "🔗 link: " + short(to_field(src[n.start_end:n.end_start]) or n.attrs["href"], 36),
+                values[lk[j]] = n.attrs["href"]
+                sub.append({"name": lk[j], "label": "🔗 link: " + short(to_field(src[n.start_end:n.end_start]) or n.attrs["href"], 36),
                             "widget": "string"})
+            box, faq = faq_list(src)
+            if box is not None:
+                values["perguntas"] = faq
+                sub.insert(0, {"name": "perguntas", "label": "Perguntas (toque em + pra adicionar, arraste pra reordenar)",
+                               "widget": "list", "summary": "{{fields.pergunta}}", "collapsed": True,
+                               "fields": [{"name": "pergunta", "label": "Pergunta", "widget": "string"},
+                                          {"name": "resposta", "label": "Resposta", "widget": "markdown",
+                                           "editor_components": []}]})
+            for k, url in zip(stable_keys("i", images(src)), images(src)):
+                values[k] = url
+                sub.append({"name": k, "label": image_label(src, url), "widget": "image", "required": False})
             if sub:
                 content[key] = {**values, **{k: v for k, v in saved.get(key, {}).items() if k in values}}
                 fields.append({"name": key, "label": f"{len(fields) + 1} · " + fold_label(src, fold.stem[3:]), "widget": "object",
@@ -197,16 +331,26 @@ def build_page(page, prazo):
         mine = values.get("d" + fold.name[:2], {})
         texts, links = find(src)
         edits = []
-        for i, n in enumerate(texts):
+        tk = stable_keys("t", [to_field(src[n.start_end:n.end_start]) for n in texts])
+        lk = stable_keys("l", [n.attrs["href"] + src[n.start_end:n.end_start] for n in links])
+        for k, n in zip(tk, texts):
             inner = src[n.start_end:n.end_start]
-            if f"t{i}" in mine and mine[f"t{i}"] != to_field(inner):  # untouched copy stays byte-for-byte
-                edits.append((n.start_end, n.end_start, from_field(mine[f"t{i}"], _is_plain(inner))))
-        for j, n in enumerate(links):
-            if f"l{j}" in mine and mine[f"l{j}"] != n.attrs["href"]:
+            if k in mine and mine[k] != to_field(inner):  # untouched copy stays byte-for-byte
+                edits.append((n.start_end, n.end_start, from_field(mine[k], _is_plain(inner))))
+        for k, n in zip(lk, links):
+            if k in mine and mine[k] != n.attrs["href"]:
                 tag = src[n.start:n.start_end]
-                edits.append((n.start, n.start_end, re.sub(r'href="[^"]*"', lambda _: f'href="{H.escape(mine[f"l{j}"])}"', tag, count=1)))
+                edits.append((n.start, n.start_end, re.sub(r'href="[^"]*"', lambda _, v=mine[k]: f'href="{H.escape(v)}"', tag, count=1)))
+        box, faq = faq_list(src)
+        if box is not None and "perguntas" in mine and mine["perguntas"] != faq:  # untouched list stays byte-for-byte
+            edits.append((box.start, box.end, render_faq(mine["perguntas"])))
         for a, b, new in sorted(edits, reverse=True):
             src = src[:a] + new + src[b:]
+        original = images(fold.read_text(encoding="utf-8"))
+        for k, url in zip(stable_keys("i", original), original):
+            new_url = mine.get(k)
+            if new_url and new_url != url:
+                src = src.replace(url, optimize(new_url))
         marker = f"<!--FOLD {fold.name[:2]}-->"
         if marker not in html:
             raise SystemExit(f"{page}: {fold.name} has no slot in moldura.html")

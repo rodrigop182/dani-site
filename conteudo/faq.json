@@ -1,33 +1,41 @@
 {
  "d01": {
-  "t0": "Daniela Lefebvre",
-  "t1": "Dúvidas Frequentes",
-  "t2": "Tire aqui suas dúvidas e caso ainda as possua, preencha o formulário!"
+  "td8b014": "Daniela Lefebvre",
+  "t78867a": "Dúvidas Frequentes",
+  "tb097ed": "Tire aqui suas dúvidas e caso ainda as possua, preencha o formulário!",
+  "i7f891b": "https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-mobile-v2.webp",
+  "i09a32a": "https://danielalefebvre.com.br/wp-content/uploads/2026/07/dani-banner-organico-web-v2.webp"
  },
  "d02": {
-  "t0": "Perguntas Frequentes (F.A.Q.)",
-  "t1": "Quais horários?",
-  "t2": "Segunda a sexta: 09h às 18h",
-  "t3": "Como faço para agendar?",
-  "t4": "Para contratar seu atendimento <a href=\"https://wa.me/5521990860187\" style=\"color:#620303;font-weight:600;text-decoration:underline;\">clique aqui</a> e fale conosco.",
-  "t5": "Quais as formas de pagamento?",
-  "t6": "PIX",
-  "t7": "PicPay",
-  "t8": "Mercado Pago",
-  "t9": "Paypal",
-  "t10": "Boleto",
-  "t11": "Transferência",
-  "t12": "Em caso de devoluções",
-  "t13": "Prazo de DESISTÊNCIA com REEMBOLSO do MAPA KÁRMICO é de 72 horas.",
-  "t14": "Em caso de urgências",
-  "t15": "Caso você queira antecipação de qualquer um dos seus trabalhos solicitados, existe uma TAXA no valor de R$ 50,00.",
-  "l0": "https://wa.me/5521990860187"
+  "t36faeb": "Perguntas Frequentes (F.A.Q.)",
+  "perguntas": [
+   {
+    "pergunta": "Quais horários?",
+    "resposta": "Segunda a sexta: 09h às 18h"
+   },
+   {
+    "pergunta": "Como faço para agendar?",
+    "resposta": "Para contratar seu atendimento [clique aqui](https://wa.me/5521990860187) e fale conosco."
+   },
+   {
+    "pergunta": "Quais as formas de pagamento?",
+    "resposta": "- PIX\n- PicPay\n- Mercado Pago\n- Paypal\n- Boleto\n- Transferência"
+   },
+   {
+    "pergunta": "Em caso de devoluções",
+    "resposta": "Prazo de DESISTÊNCIA com REEMBOLSO do MAPA KÁRMICO é de 72 horas."
+   },
+   {
+    "pergunta": "Em caso de urgências",
+    "resposta": "Caso você queira antecipação de qualquer um dos seus trabalhos solicitados, existe uma TAXA no valor de R$ 50,00."
+   }
+  ]
  },
  "d03": {
-  "t0": "Fale conosco através do WhatsApp",
-  "t1": "WhatsApp",
-  "t2": "Ou preencha o formulário de contato",
-  "t3": "Preencha o formulário para saber mais sobre nossos produtos!",
-  "l0": "https://wa.me/5521990860187"
+  "td5fed6": "Fale conosco através do WhatsApp",
+  "tb336fc": "WhatsApp",
+  "ta82ed3": "Ou preencha o formulário de contato",
+  "ta965b8": "Preencha o formulário para saber mais sobre nossos produtos!",
+  "ldfc71b": "https://wa.me/5521990860187"
  }
 }

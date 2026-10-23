@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - run: python3 build.py
+      - run: pip install --quiet pillow markdown && python3 build.py
       - name: upload to HostGator in one sftp connection (the host blocks bursts)
         env:
           KEY: ${{ secrets.SFTP_KEY }}
@@ -31,7 +31,11 @@ jobs:
             echo "-mkdir public_html/painel"
             echo "put painel/index.html public_html/painel/index.html"
             echo "put painel/config.yml public_html/painel/config.yml"
-            if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^assets/'; then echo "put -r assets public_html/_site/assets"; fi
+            if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -v '^assets/painel/' | grep -q '^assets/'; then echo "put -r assets public_html/_site/assets"; fi
+            if ls out/painel-img/*.webp >/dev/null 2>&1; then  # photos uploaded in the panel, already resized to webp
+              echo "-mkdir public_html/_site/assets/painel"
+              for f in out/painel-img/*.webp; do echo "put $f public_html/_site/assets/painel/"; done
+            fi
           } > batch
           for i in 1 2 3; do sftp -b batch -i ~/.ssh/deploy -P 2222 -o BatchMode=yes dan12453@sh-pro108.hostgator.com.br && break; sleep 60; done
       - name: check live
