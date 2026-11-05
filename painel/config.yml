@@ -87,13 +87,13 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "ta71710",
-         "label": "Sua vida não começou nesta vida.",
+         "name": "t7e11b4",
+         "label": "Sua alma traz memórias, dons e padrões de outra…",
          "widget": "string"
         },
         {
-         "name": "t422f94",
-         "label": "Te conto o que você traz de outras encarnações…",
+         "name": "t5b90b9",
+         "label": "Eu traduzo isso em clareza e direcionamento.",
          "widget": "string"
         },
         {
@@ -272,31 +272,8 @@
        ]
       },
       {
-       "name": "d04",
-       "label": "4 · Como você recebe seu Mapa Kármico",
-       "widget": "object",
-       "collapsed": true,
-       "fields": [
-        {
-         "name": "t499245",
-         "label": "Em 1 minuto",
-         "widget": "string"
-        },
-        {
-         "name": "tef3b72",
-         "label": "Como você recebe seu Mapa Kármico",
-         "widget": "string"
-        },
-        {
-         "name": "te9c4dc",
-         "label": "A Dani explica como a sua leitura chega até voc…",
-         "widget": "text"
-        }
-       ]
-      },
-      {
        "name": "d05",
-       "label": "5 · A história que deu origem à minha missão",
+       "label": "4 · A história que deu origem à minha missão",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -375,7 +352,7 @@
       },
       {
        "name": "d06",
-       "label": "6 · Depoimentos sobre o Mapa",
+       "label": "5 · Depoimentos sobre o Mapa",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -393,7 +370,7 @@
       },
       {
        "name": "d07",
-       "label": "7 · Perguntas frequentes",
+       "label": "6 · Perguntas frequentes",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -426,7 +403,7 @@
       },
       {
        "name": "d08",
-       "label": "8 · Ficou com mais alguma dúvida?",
+       "label": "7 · Ficou com mais alguma dúvida?",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -868,31 +845,8 @@
        ]
       },
       {
-       "name": "d07",
-       "label": "7 · Como você recebe seu Mapa Kármico",
-       "widget": "object",
-       "collapsed": true,
-       "fields": [
-        {
-         "name": "t499245",
-         "label": "Em 1 minuto",
-         "widget": "string"
-        },
-        {
-         "name": "tef3b72",
-         "label": "Como você recebe seu Mapa Kármico",
-         "widget": "string"
-        },
-        {
-         "name": "te9c4dc",
-         "label": "A Dani explica como a sua leitura chega até voc…",
-         "widget": "text"
-        }
-       ]
-      },
-      {
        "name": "d08",
-       "label": "8 · Depoimentos sobre o Mapa",
+       "label": "7 · Depoimentos sobre o Mapa",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -915,7 +869,7 @@
       },
       {
        "name": "d09",
-       "label": "9 · A história que deu origem à minha missão",
+       "label": "8 · A história que deu origem à minha missão",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -994,7 +948,7 @@
       },
       {
        "name": "d10",
-       "label": "10 · Perguntas frequentes",
+       "label": "9 · Perguntas frequentes",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -1042,7 +996,7 @@
       },
       {
        "name": "d11",
-       "label": "11 · Ficou com mais alguma dúvida?",
+       "label": "10 · Ficou com mais alguma dúvida?",
        "widget": "object",
        "collapsed": true,
        "fields": [
