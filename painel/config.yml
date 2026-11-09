@@ -87,16 +87,6 @@
        "collapsed": true,
        "fields": [
         {
-         "name": "t7e11b4",
-         "label": "Sua alma traz memórias, dons e padrões de outra…",
-         "widget": "string"
-        },
-        {
-         "name": "t5b90b9",
-         "label": "Eu traduzo isso em clareza e direcionamento.",
-         "widget": "string"
-        },
-        {
          "name": "ta22f15",
          "label": "Análise feita por mãos humanas",
          "widget": "string"
