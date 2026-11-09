@@ -1,10 +1,6 @@
 <section class="dl-sobre">
   <div class="dl-sobre__wrap">
 
-    <header class="dl-sobre__manifesto">
-      <p class="dl-sobre__selo">Análise feita por mãos humanas</p> 
-    </header>
-
     <article class="dl-sobre__intro">
       <h2 class="dl-sobre__title">O que é o Mapa Kármico?</h2>
 
@@ -67,7 +63,7 @@
   --s-line:rgba(80,3,3,.16);
   --s-trail:rgba(80,3,3,.18);
   width:100%; box-sizing:border-box;
-  padding:64px 20px 72px;
+  padding:40px 20px 72px;
   font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif;
   color:var(--s-text);
   overflow:hidden;
@@ -197,49 +193,20 @@ p.dl-sobre__detalhe{
   font-style:normal;font-weight:700;font-size:1.1rem;color:var(--s-green);
 }
 
-.dl-sobre__manifesto{
-  margin:0 0 48px;padding:0 0 40px;
-  border-bottom:1px solid var(--s-line);
-  text-align:left;
-}
-p.dl-sobre__frase{
-  font-family:'Cormorant Garamond',Georgia,serif;
-  color:var(--s-ink);font-weight:600;
-  font-size:clamp(2.2rem,6.4vw,3.6rem);line-height:1.02;
-  letter-spacing:-.015em;
-  margin:0 0 16px !important;
-  text-wrap:balance;
-}
-p.dl-sobre__frase-sub{
-  font-size:clamp(1.05rem,3.2vw,1.22rem);line-height:1.55;
-  color:var(--s-text);font-weight:500;
-  max-width:52ch;
-  margin:0 0 22px !important;
-}
-p.dl-sobre__selo{
-  display:inline-flex;align-items:center;gap:10px;
-  font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--s-green);
-}
-p.dl-sobre__selo::before{
-  content:"";width:8px;height:8px;background:var(--s-green);transform:rotate(45deg);flex:0 0 auto;
-}
-
 @media (min-width:900px){
-  .dl-sobre{padding:80px 32px 88px;}
+  .dl-sobre{padding:48px 32px 88px;}
   .dl-sobre__wrap{
     grid-template-columns:1.02fr .98fr;
     gap:44px 68px;align-items:start;
   }
-  .dl-sobre__manifesto{grid-column:1 / -1;grid-row:1;margin-bottom:12px;}
   .dl-sobre__intro{
-    grid-column:1;grid-row:2 / span 2;align-self:start;
+    grid-column:1;grid-row:1 / span 2;align-self:start;
     padding-right:68px;border-right:1px solid var(--s-line);
   }
   .dl-sobre__ganhos{
-    grid-column:2;grid-row:2;
+    grid-column:2;grid-row:1;
     margin-top:0;padding-top:0;border-top:none;
   }
-  .dl-sobre__bonus{grid-column:2;grid-row:3;align-self:start;margin-top:0;}
+  .dl-sobre__bonus{grid-column:2;grid-row:2;align-self:start;margin-top:0;}
 }
 </style>

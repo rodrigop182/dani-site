@@ -426,6 +426,29 @@
   }
 }
 
+.dani-mapa-banner-v4__action {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-width: 100%;
+}
+
+.dani-mapa-banner-v4__trust {
+  margin: 12px 0 0 !important;
+  padding: 0 !important;
+  color: #1a5c35 !important;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+@media (max-width: 639px) and (orientation: portrait) {
+  .dani-mapa-banner-v4__action { width: 100%; max-width: 370px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .dani-mapa-banner-v4__button {
     transition: none;
@@ -451,7 +474,10 @@
       <p class="dani-mapa-banner-v4__eyebrow">Daniela Lefebvre</p> 
       <h1 id="dani-mapa-banner-v4-title" class="dani-mapa-banner-v4__title"><span>Mapa</span><em>Kármico</em></h1>
       <p class="dani-mapa-banner-v4__copy">Tome decisões mais certeiras, melhore seus relacionamentos e atraia oportunidades valiosas na vida.</p> 
-      <a class="dani-mapa-banner-v4__button" href="https://pay.kiwify.com.br/KngKAld" data-track-cta="hero_mapa_quebrar_padroes" data-track-destination="https://pay.kiwify.com.br/KngKAld">Quero meu Mapa Kármico</a>
+      <div class="dani-mapa-banner-v4__action">
+        <a class="dani-mapa-banner-v4__button" href="https://pay.kiwify.com.br/KngKAld" data-track-cta="hero_mapa_quebrar_padroes" data-track-destination="https://pay.kiwify.com.br/KngKAld">Quero meu Mapa Kármico</a>
+        <p class="dani-mapa-banner-v4__trust">Análise feita por mãos humanas</p>
+      </div>
     </div>
   </div>
 </section>
