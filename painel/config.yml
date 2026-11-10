@@ -388,18 +388,6 @@
          "widget": "text"
         },
         {
-         "name": "ieace59",
-         "label": "🖼 mapa-votos-740.webp",
-         "widget": "image",
-         "required": false
-        },
-        {
-         "name": "id58e3e",
-         "label": "🖼 mapa-dados-730.webp",
-         "widget": "image",
-         "required": false
-        },
-        {
          "name": "i8c2339",
          "label": "🖼 mapa-capa-690.webp",
          "widget": "image",
