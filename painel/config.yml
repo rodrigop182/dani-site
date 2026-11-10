@@ -386,12 +386,6 @@
          "name": "ta06d09",
          "label": "Ele se torna um documento da sua alma. Um guia…",
          "widget": "text"
-        },
-        {
-         "name": "i8c2339",
-         "label": "🖼 mapa-capa-690.webp",
-         "widget": "image",
-         "required": false
         }
        ]
       },
