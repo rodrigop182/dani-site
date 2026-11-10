@@ -262,8 +262,154 @@
        ]
       },
       {
+       "name": "d04",
+       "label": "4 · O que você recebe no seu Mapa Kármico",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "tcca2d1",
+         "label": "O que você recebe no seu Mapa Kármico",
+         "widget": "string"
+        },
+        {
+         "name": "tfb4752",
+         "label": "O Mapa Kármico é uma análise personalizada para…",
+         "widget": "text"
+        },
+        {
+         "name": "tcd4081",
+         "label": "Ele revela registros de vidas passadas, missão…",
+         "widget": "text"
+        },
+        {
+         "name": "t239a6c",
+         "label": "Você recebe explicações claras sobre como esses…",
+         "widget": "text"
+        },
+        {
+         "name": "t8c5e7b",
+         "label": "Na sua leitura, você vai descobrir:",
+         "widget": "string"
+        },
+        {
+         "name": "t43668e",
+         "label": "O ano, continente e país da sua encarnação ante…",
+         "widget": "string"
+        },
+        {
+         "name": "tf2f33e",
+         "label": "A cor da sua aura de personalidade",
+         "widget": "string"
+        },
+        {
+         "name": "ta14fb0",
+         "label": "O estágio de evolução da sua alma",
+         "widget": "string"
+        },
+        {
+         "name": "tfe01be",
+         "label": "Seus votos kármicos e como quebrá-los",
+         "widget": "string"
+        },
+        {
+         "name": "t67bf80",
+         "label": "A idade de libertação do seu karma",
+         "widget": "string"
+        },
+        {
+         "name": "t584bd1",
+         "label": "A profissão que sua alma exerceu na vida passada",
+         "widget": "string"
+        },
+        {
+         "name": "t3e3d40",
+         "label": "Sua marca kármica",
+         "widget": "string"
+        },
+        {
+         "name": "t1b0888",
+         "label": "Sua missão e aprendizado encarnatório",
+         "widget": "string"
+        },
+        {
+         "name": "t650823",
+         "label": "Seu karma amoroso e o caminho de libertação afe…",
+         "widget": "string"
+        },
+        {
+         "name": "teff43f",
+         "label": "Seu arcano pessoal",
+         "widget": "string"
+        },
+        {
+         "name": "t3d48ac",
+         "label": "Seus principais karmas e como se libertar deles",
+         "widget": "string"
+        },
+        {
+         "name": "tc39cbf",
+         "label": "Essa não é uma análise genérica.",
+         "widget": "string"
+        },
+        {
+         "name": "t7317bf",
+         "label": "Cada Mapa é feito manualmente, com estudo indiv…",
+         "widget": "text"
+        },
+        {
+         "name": "t0f326a",
+         "label": "Você recebe uma leitura feita para a sua histór…",
+         "widget": "text"
+        },
+        {
+         "name": "t2cc6f7",
+         "label": "E existe um cuidado especial com o seu emociona…",
+         "widget": "string"
+        },
+        {
+         "name": "tdde397",
+         "label": "O Mapa não expõe traumas, cenas dolorosas ou ac…",
+         "widget": "text"
+        },
+        {
+         "name": "t95ca95",
+         "label": "Você recebe um documento claro, didático e fáci…",
+         "widget": "text"
+        },
+        {
+         "name": "tba6987",
+         "label": "O Mapa só precisa ser feito uma vez na vida.",
+         "widget": "string"
+        },
+        {
+         "name": "ta06d09",
+         "label": "Ele se torna um documento da sua alma. Um guia…",
+         "widget": "text"
+        },
+        {
+         "name": "ieace59",
+         "label": "🖼 mapa-votos-740.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "id58e3e",
+         "label": "🖼 mapa-dados-730.webp",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i8c2339",
+         "label": "🖼 mapa-capa-690.webp",
+         "widget": "image",
+         "required": false
+        }
+       ]
+      },
+      {
        "name": "d05",
-       "label": "4 · A história que deu origem à minha missão",
+       "label": "5 · A história que deu origem à minha missão",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -342,7 +488,7 @@
       },
       {
        "name": "d06",
-       "label": "5 · Depoimentos sobre o Mapa",
+       "label": "6 · Depoimentos sobre o Mapa",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -360,7 +506,7 @@
       },
       {
        "name": "d07",
-       "label": "6 · Perguntas frequentes",
+       "label": "7 · Perguntas frequentes",
        "widget": "object",
        "collapsed": true,
        "fields": [
@@ -393,7 +539,7 @@
       },
       {
        "name": "d08",
-       "label": "7 · Ficou com mais alguma dúvida?",
+       "label": "8 · Ficou com mais alguma dúvida?",
        "widget": "object",
        "collapsed": true,
        "fields": [
