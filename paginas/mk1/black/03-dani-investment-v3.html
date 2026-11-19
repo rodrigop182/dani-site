@@ -316,11 +316,40 @@
 
 @media (max-width: 480px) {
 }
+
+/* Black Friday header on top of the price card */
+.dani-investment-v3__shell { overflow: hidden; }
+.dani-investment-v3__bf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: calc(-1 * clamp(30px, 4vw, 42px)) calc(-1 * clamp(18px, 4vw, 42px)) 26px !important;
+  padding: 14px 16px !important;
+  background: #1c0606;
+  box-shadow: inset 0 -1px 0 rgba(214, 180, 109, 0.45);
+  color: #ead3a0 !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: 28px !important;
+  font-style: italic;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+}
+.dani-investment-v3__bf::before,
+.dani-investment-v3__bf::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #d6b46d;
+  transform: rotate(45deg);
+  opacity: 0.8;
+}
 </style>
 
 <section class="dani-investment-v3" id="oferta" aria-labelledby="dani-investment-v3-title">
   <div class="dani-investment-v3__wrap">
     <div class="dani-investment-v3__shell">
+      <p class="dani-investment-v3__bf">Black Friday</p>
       <h2 class="dani-investment-v3__title" id="dani-investment-v3-title">Investimento</h2>
 
       <div class="dani-investment-v3__price-group">
