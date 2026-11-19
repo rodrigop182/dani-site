@@ -1,17 +1,16 @@
 <style>
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 800; font-display: swap; src: url(/_site/assets/fonts/barlow-condensed-800-latin.woff2) format('woff2'); }
 .dani-bf-band {
   position: relative;
   overflow: hidden;
   padding: 13px 0;
-  background: #0a0a0a;
+  background: #1c0606;
   color: #d6b46d;
-  box-shadow: inset 0 1px 0 rgba(214, 180, 109, 0.55), inset 0 -1px 0 rgba(214, 180, 109, 0.55);
+  box-shadow: inset 0 1px 0 rgba(214, 180, 109, 0.45), inset 0 -1px 0 rgba(214, 180, 109, 0.45);
 }
 .dani-bf-band__track {
   display: flex;
   width: max-content;
-  animation: dani-bf-band 38s linear infinite;
+  animation: dani-bf-band 46s linear infinite;
 }
 .dani-bf-band__row {
   display: flex;
@@ -21,29 +20,39 @@
 .dani-bf-band__row span {
   display: inline-flex;
   align-items: center;
-  font-family: "Barlow Condensed", "Plus Jakarta Sans", Arial, sans-serif;
-  font-size: 26px;
-  font-weight: 800;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
   line-height: 1;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   white-space: nowrap;
+}
+.dani-bf-band__row .dani-bf-band__em {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: #ead3a0;
 }
 .dani-bf-band__row span::after {
   content: "";
   width: 6px;
   height: 6px;
-  margin: 0 26px;
+  margin: 0 28px;
   background: #d6b46d;
   transform: rotate(45deg);
-  opacity: 0.85;
+  opacity: 0.8;
 }
 @keyframes dani-bf-band { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (max-width: 480px) {
   .dani-bf-band { padding: 10px 0; }
-  .dani-bf-band__row span { font-size: 19px; }
+  .dani-bf-band__row span { font-size: 11px; letter-spacing: 0.16em; }
+  .dani-bf-band__row .dani-bf-band__em { font-size: 20px; }
   .dani-bf-band__row span::after { width: 5px; height: 5px; margin: 0 18px; }
-  .dani-bf-band__track { animation-duration: 30s; }
+  .dani-bf-band__track { animation-duration: 36s; }
 }
 @media (prefers-reduced-motion: reduce) {
   .dani-bf-band__track { animation: none; }
@@ -51,7 +60,7 @@
 </style>
 <div class="dani-bf-band" role="note" aria-label="Black Friday: 54% OFF, Mapa Kármico de R$250 por R$113,90, só para os 100 primeiros">
   <div class="dani-bf-band__track" aria-hidden="true">
-    <div class="dani-bf-band__row"><span>Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span></div>
-    <div class="dani-bf-band__row"><span>Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span></div>
+    <div class="dani-bf-band__row"><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span></div>
+    <div class="dani-bf-band__row"><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span><span class="dani-bf-band__em">Black Friday</span><span>54% OFF</span><span>Mapa Kármico de R$250 por R$113,90</span><span>Só para os 100 primeiros</span></div>
   </div>
 </div>
