@@ -366,6 +366,9 @@ def build_page(page, prazo, black=None):
             new_url = mine.get(k)
             if new_url and new_url != url:
                 src = src.replace(url, optimize(new_url))
+        before = ROOT / "paginas" / page / "black" / f"{fold.name[:2]}-antes.html"
+        if black is not None and before.exists():  # Black Friday band between folds
+            src = before.read_text(encoding="utf-8") + src
         marker = f"<!--FOLD {fold.name[:2]}-->"
         if marker not in html:
             raise SystemExit(f"{page}: {fold.name} has no slot in moldura.html")

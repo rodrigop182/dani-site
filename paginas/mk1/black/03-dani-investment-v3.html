@@ -299,40 +299,6 @@
   }
 }
 
-/* Black Friday 2026: crossed tapes near the price (remove after 27/11 by reverting the PR) */
-.dani-investment-v3__tapes {
-  position: relative;
-  height: 96px;
-  margin: -18px -18px -40px;
-  z-index: 2;
-  pointer-events: none;
-}
-
-.dani-investment-v3__tape {
-  position: absolute;
-  left: -20%;
-  right: -20%;
-  top: 50%;
-  display: flex;
-  justify-content: center;
-  overflow: hidden;
-  gap: 18px;
-  padding: 9px 0;
-  background: #0b0b0b;
-  color: #ffd400;
-  font-family: "Plus Jakarta Sans", Arial, sans-serif;
-  font-size: 15px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
-}
-
-.dani-investment-v3__tape--a { transform: translateY(-50%) rotate(-3deg); }
-.dani-investment-v3__tape--b { transform: translateY(-50%) rotate(2.5deg); background: #141414; }
-
 .dani-investment-v3__scarcity {
   display: inline-flex;
   align-items: center;
@@ -349,18 +315,10 @@
 }
 
 @media (max-width: 480px) {
-  .dani-investment-v3__tapes { height: 84px; margin: -10px -14px -34px; }
-  .dani-investment-v3__tape--a { transform: translateY(-50%) rotate(-5deg); }
-  .dani-investment-v3__tape--b { transform: translateY(-50%) rotate(4deg); }
-  .dani-investment-v3__tape { font-size: 13px; gap: 14px; padding: 8px 0; }
 }
 </style>
 
 <section class="dani-investment-v3" id="oferta" aria-labelledby="dani-investment-v3-title">
-  <div class="dani-investment-v3__tapes" aria-hidden="true">
-    <div class="dani-investment-v3__tape dani-investment-v3__tape--a"><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span></div>
-    <div class="dani-investment-v3__tape dani-investment-v3__tape--b"><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span><span>Black Friday</span><span>54% OFF</span><span>Só para os 100 primeiros</span></div>
-  </div>
   <div class="dani-investment-v3__wrap">
     <div class="dani-investment-v3__shell">
       <h2 class="dani-investment-v3__title" id="dani-investment-v3-title">Investimento</h2>
