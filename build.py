@@ -270,8 +270,12 @@ def optimize(url):
 # ---------- extract: folds -> conteudo/*.json + painel/config.yml ----------
 
 def extract():
-    files = [{"name": "prazo", "label": "⏱ Prazo de entrega", "file": "conteudo/site.json",
-              "fields": [{"name": "prazo", "label": "Prazo (aparece nas 2 páginas do Mapa Kármico)", "widget": "string"}]}]
+    files = [{"name": "prazo", "label": "⏱ Prazo de entrega e Black Friday", "file": "conteudo/site.json",
+              "fields": [{"name": "prazo", "label": "Prazo (aparece nas 2 páginas do Mapa Kármico)", "widget": "string"},
+                         {"name": "black_friday", "label": "Black Friday na página de anúncios (ligado = preço Black)",
+                          "widget": "boolean", "required": False, "default": False},
+                         {"name": "black_parcela", "label": "Black: valor da parcela em 12x (igual aparece na Kiwify). Vazio = mostra só à vista",
+                          "widget": "string", "required": False}]}]
     site = ROOT / "conteudo" / "site.json"
     if not site.exists():
         site.write_text(json.dumps({"prazo": "3 dias úteis"}, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -324,11 +328,21 @@ def extract():
 
 # ---------- build: templates + conteudo -> out/ ----------
 
-def build_page(page, prazo):
+def black_fold(page, fold, parcela):
+    """Black Friday variant of a fold (paginas/<page>/black/), switched on in the panel."""
+    src = (ROOT / "paginas" / page / "black" / fold.name).read_text(encoding="utf-8")
+    if parcela:
+        return src.replace("<strong>R$??,??</strong>", f"<strong>{H.escape(parcela)}</strong>")
+    src = re.sub(r"<small>12X</small>\s*<strong>R\$\?\?,\?\?</strong>", "<small>À VISTA</small> <strong>R$113,90</strong>", src)
+    return re.sub(r'\s*<p class="dani-investment-v3__cash">.*?</p>', "", src, count=1)
+
+
+def build_page(page, prazo, black=None):
     values = json.loads((ROOT / "conteudo" / f"{page}.json").read_text(encoding="utf-8"))
     html = (ROOT / "paginas" / page / "moldura.html").read_text(encoding="utf-8")
     for fold in folds(page):
-        src = fold.read_text(encoding="utf-8")
+        use_black = black is not None and (ROOT / "paginas" / page / "black" / fold.name).exists()
+        src = black_fold(page, fold, black) if use_black else fold.read_text(encoding="utf-8")
         mine = values.get("d" + fold.name[:2], {})
         texts, links = find(src)
         edits = []
@@ -347,7 +361,7 @@ def build_page(page, prazo):
             edits.append((box.start, box.end, render_faq(mine["perguntas"])))
         for a, b, new in sorted(edits, reverse=True):
             src = src[:a] + new + src[b:]
-        original = images(fold.read_text(encoding="utf-8"))
+        original = images(black_fold(page, fold, black) if use_black else fold.read_text(encoding="utf-8"))
         for k, url in zip(stable_keys("i", original), original):
             new_url = mine.get(k)
             if new_url and new_url != url:
@@ -368,11 +382,13 @@ def build_page(page, prazo):
 
 
 def build():
-    prazo = json.loads((ROOT / "conteudo" / "site.json").read_text(encoding="utf-8"))["prazo"].strip()
+    site = json.loads((ROOT / "conteudo" / "site.json").read_text(encoding="utf-8"))
+    prazo = site["prazo"].strip()
+    black = (site.get("black_parcela") or "").strip() if site.get("black_friday") is True else None
     if not prazo or len(prazo) > 40:
         raise SystemExit("prazo vazio ou longo demais")
     for page in PAGES:
-        print("built", build_page(page, prazo).relative_to(ROOT))
+        print("built", build_page(page, prazo, black if page == "mk1" else None).relative_to(ROOT))
 
 
 if __name__ == "__main__":

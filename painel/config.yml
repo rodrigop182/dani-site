@@ -20,13 +20,26 @@
    "files": [
     {
      "name": "prazo",
-     "label": "⏱ Prazo de entrega",
+     "label": "⏱ Prazo de entrega e Black Friday",
      "file": "conteudo/site.json",
      "fields": [
       {
        "name": "prazo",
        "label": "Prazo (aparece nas 2 páginas do Mapa Kármico)",
        "widget": "string"
+      },
+      {
+       "name": "black_friday",
+       "label": "Black Friday na página de anúncios (ligado = preço Black)",
+       "widget": "boolean",
+       "required": false,
+       "default": false
+      },
+      {
+       "name": "black_parcela",
+       "label": "Black: valor da parcela em 12x (igual aparece na Kiwify). Vazio = mostra só à vista",
+       "widget": "string",
+       "required": false
       }
      ]
     },
