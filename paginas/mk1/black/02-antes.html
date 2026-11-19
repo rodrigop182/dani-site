@@ -3,10 +3,10 @@
 .dani-bf-band {
   position: relative;
   overflow: hidden;
-  padding: 22px 0;
+  padding: 13px 0;
   background: #0a0a0a;
-  color: #ffd400;
-  box-shadow: inset 0 1px 0 rgba(255, 212, 0, 0.55), inset 0 -1px 0 rgba(255, 212, 0, 0.55);
+  color: #d6b46d;
+  box-shadow: inset 0 1px 0 rgba(214, 180, 109, 0.55), inset 0 -1px 0 rgba(214, 180, 109, 0.55);
 }
 .dani-bf-band__track {
   display: flex;
@@ -22,27 +22,27 @@
   display: inline-flex;
   align-items: center;
   font-family: "Barlow Condensed", "Plus Jakarta Sans", Arial, sans-serif;
-  font-size: 40px;
+  font-size: 26px;
   font-weight: 800;
   line-height: 1;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
 }
 .dani-bf-band__row span::after {
   content: "";
-  width: 9px;
-  height: 9px;
-  margin: 0 34px;
-  background: #ffd400;
+  width: 6px;
+  height: 6px;
+  margin: 0 26px;
+  background: #d6b46d;
   transform: rotate(45deg);
   opacity: 0.85;
 }
 @keyframes dani-bf-band { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (max-width: 480px) {
-  .dani-bf-band { padding: 16px 0; }
-  .dani-bf-band__row span { font-size: 28px; }
-  .dani-bf-band__row span::after { width: 7px; height: 7px; margin: 0 20px; }
+  .dani-bf-band { padding: 10px 0; }
+  .dani-bf-band__row span { font-size: 19px; }
+  .dani-bf-band__row span::after { width: 5px; height: 5px; margin: 0 18px; }
   .dani-bf-band__track { animation-duration: 30s; }
 }
 @media (prefers-reduced-motion: reduce) {
