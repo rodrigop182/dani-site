@@ -382,7 +382,7 @@ def build_page(page, prazo, black=False):
 def build():
     site = json.loads((ROOT / "conteudo" / "site.json").read_text(encoding="utf-8"))
     prazo = site["prazo"].strip()
-    black = site.get("black_friday") is True
+    black = str(site.get("black_friday")).strip().lower() == "true"  # panel may save bool or string
     if not prazo or len(prazo) > 40:
         raise SystemExit("prazo vazio ou longo demais")
     for page in PAGES:
