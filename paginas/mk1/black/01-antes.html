@@ -1,0 +1,81 @@
+<style>
+.dani-bf-top {
+  position: relative;
+  padding: 0 16px;
+  background:
+    radial-gradient(ellipse 60% 140% at 50% 0%, rgba(98, 3, 3, 0.55), transparent 70%),
+    #1c0606;
+  color: #fff8f1;
+  box-shadow: inset 0 -1px 0 rgba(214, 180, 109, 0.45);
+}
+.dani-bf-top p { margin: 0; padding: 0; }
+.dani-bf-top__in {
+  max-width: 1280px;
+  min-height: 56px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+.dani-bf-top__brand,
+.dani-bf-top__bf {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.dani-bf-top__brand em,
+.dani-bf-top__bf {
+  font-style: italic;
+  color: #ead3a0;
+}
+.dani-bf-top__dot {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  background: #d6b46d;
+  transform: rotate(45deg);
+}
+.dani-bf-top__offer {
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #d6b46d;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .dani-bf-top__in { min-height: 46px; gap: 14px; }
+  .dani-bf-top__brand, .dani-bf-top__bf { font-size: 21px; }
+  .dani-bf-top__dot { width: 6px; height: 6px; }
+  .dani-bf-top__offer, .dani-bf-top__dot--offer { display: none; }
+}
+/* Celular: o hero aprovado ocupa a tela inteira; desconta a altura deste cabeçalho pra ele continuar cabendo. */
+@media (max-width: 639px) and (orientation: portrait) {
+  .dani-bf-top ~ .dani-mapa-banner-v4,
+  .dani-bf-top ~ .dani-mapa-banner-v4 .dani-mapa-banner-v4__wrap {
+    min-height: clamp(614px, calc(100vh - 46px), 894px);
+  }
+}
+@media (max-width: 380px) {
+  .dani-bf-top ~ .dani-mapa-banner-v4,
+  .dani-bf-top ~ .dani-mapa-banner-v4 .dani-mapa-banner-v4__wrap {
+    min-height: clamp(574px, calc(100vh - 46px), 814px);
+  }
+}
+</style>
+<header class="dani-bf-top" aria-label="Mapa Kármico, Black Friday">
+  <div class="dani-bf-top__in">
+    <p class="dani-bf-top__brand">Mapa <em>Kármico</em></p>
+    <span class="dani-bf-top__dot" aria-hidden="true"></span>
+    <p class="dani-bf-top__bf">Black Friday</p>
+    <span class="dani-bf-top__dot dani-bf-top__dot--offer" aria-hidden="true"></span>
+    <span class="dani-bf-top__offer">54% OFF · só para os 100 primeiros</span>
+  </div>
+</header>
