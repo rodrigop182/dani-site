@@ -553,19 +553,19 @@
       },
       {
        "name": "d08",
-       "label": "8 · Ficou com mais alguma dúvida?",
+       "label": "8 · Ficou com alguma dúvida ?",
        "widget": "object",
        "collapsed": true,
        "fields": [
         {
-         "name": "tf6c775",
-         "label": "Ficou com mais alguma dúvida?",
+         "name": "tc600b9",
+         "label": "Ficou com alguma dúvida?",
          "widget": "string"
         },
         {
-         "name": "t2eba3c",
-         "label": "Fale conosco pelo WhatsApp",
-         "widget": "string"
+         "name": "t3087d1",
+         "label": "A gente adora conversar. Se tiver qualquer perg…",
+         "widget": "text"
         },
         {
          "name": "tb336fc",
@@ -578,8 +578,26 @@
          "widget": "string"
         },
         {
-         "name": "la78e98",
+         "name": "l5d40fd",
          "label": "🔗 link: WhatsApp",
+         "widget": "string"
+        }
+       ]
+      },
+      {
+       "name": "d10",
+       "label": "9 · dl-extras",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "tc3a354",
+         "label": "Mapa Kármicopor Daniela Lefebvre",
+         "widget": "string"
+        },
+        {
+         "name": "te926fe",
+         "label": "Quero meu Mapa",
          "widget": "string"
         }
        ]

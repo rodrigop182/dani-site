@@ -138,10 +138,14 @@
   ]
  },
  "d08": {
-  "tf6c775": "Ficou com mais alguma dúvida?",
-  "t2eba3c": "Fale conosco pelo WhatsApp",
+  "tc600b9": "Ficou com alguma <em>dúvida</em>?",
+  "t3087d1": "A gente adora conversar. Se tiver qualquer pergunta antes de garantir o seu Mapa Kármico, fala com a gente pelo WhatsApp: a gente te responde com todo carinho.",
   "tb336fc": "WhatsApp",
   "t67b252": "A paz começa comigo",
-  "la78e98": "https://api.whatsapp.com/send?phone=5521990860187&text=Ol%C3%A1,%20tenho%20interesse%20no%20Mapa%20K%C3%A1rmico!"
+  "l5d40fd": "https://api.whatsapp.com/send?phone=5521990860187&text=Ol%C3%A1,%20tenho%20interesse%20no%20Mapa%20K%C3%A1rmico!"
+ },
+ "d10": {
+  "tc3a354": "<strong>Mapa Kármico</strong><span>por Daniela Lefebvre</span>",
+  "te926fe": "Quero meu Mapa"
  }
 }

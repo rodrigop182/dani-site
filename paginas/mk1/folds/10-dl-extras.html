@@ -1,0 +1,107 @@
+<div class="dl-buybar" id="dlBuybar" hidden>
+  <div class="dl-buybar__prod"><p class="dl-buybar__name"><strong>Mapa Kármico</strong><span>por Daniela Lefebvre</span></p></div>
+  <div class="dl-buybar__offer"><p class="dl-buybar__price"><span class="dl-buybar__inst"></span><span class="dl-buybar__cash"></span></p>
+  <a class="dl-buybar__btn dl-shine" href="#oferta" data-track-cta="buybar_fixa">Quero meu Mapa</a></div>
+</div>
+<style>
+/* sticky buy bar: price and checkout link are copied from #oferta at runtime (panel edits and Black Friday follow) */
+.dl-buybar{position:fixed;left:0;right:0;bottom:0;z-index:9990;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(37,6,6,.96);color:#fff;
+  font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif;box-shadow:0 -10px 30px -12px rgba(0,0,0,.45);
+  transform:translateY(110%);transition:transform .35s ease;}
+.dl-buybar[hidden]{display:none;}
+.dl-buybar.is-on{transform:none;}
+.dl-buybar__price{margin:0;display:flex;flex-direction:column;line-height:1.15;min-width:0;}
+.dl-buybar__inst{font-size:.95rem;font-weight:500;white-space:nowrap;}
+.dl-buybar__inst b{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:#fff;margin-left:3px;}
+.dl-buybar__cash{font-size:.78rem;opacity:.75;white-space:nowrap;}
+.dl-buybar__btn{flex:0 0 auto;display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;
+  background:#fff;color:#500303;text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:.02em;white-space:nowrap;}
+.dl-buybar__btn:hover{color:#500303;background:#fdf0f0;}
+body.has-buybar .wa-float{bottom:96px;transition:bottom .35s ease;}
+body.wa-hide .wa-float{opacity:0;pointer-events:none;transform:scale(.8);}
+.wa-float{transition:opacity .25s ease,transform .25s ease,bottom .35s ease;}
+body.has-buybar .cky{bottom:calc(84px + env(safe-area-inset-bottom));}
+.dl-buybar__prod{display:none;}
+.dl-buybar__offer{display:contents;}
+@media (min-width:900px){
+  .dl-buybar{padding:8px max(32px,calc((100% - 1120px)/2));}
+  .dl-buybar__prod{display:flex;align-items:center;gap:16px;min-width:0;}
+  .dl-buybar__name{margin:0;display:flex;flex-direction:column;line-height:1.15;}
+  .dl-buybar__name strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;font-weight:600;letter-spacing:.01em;}
+  .dl-buybar__name span{font-size:.8rem;opacity:.7;}
+  .dl-buybar__offer{display:flex;align-items:center;gap:28px;}
+  .dl-buybar__price{flex-direction:row;align-items:baseline;gap:12px;}
+  .dl-buybar__cash{font-size:.85rem;}
+  .dl-buybar__btn{min-height:40px;padding:8px 26px;font-size:.95rem;}
+}
+/* shine sweep on checkout buttons */
+.dl-shine{position:relative;overflow:hidden;isolation:isolate;}
+.dl-shine::before{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;z-index:1;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-20deg);
+  animation:dl-shine 3.2s ease-in-out infinite;}
+@keyframes dl-shine{0%,55%{left:-70%}100%{left:130%}}
+/* blocks rising on scroll (class added by JS only, so no-JS shows everything) */
+.dl-rise{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);}
+.dl-rise.is-in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .dl-shine::before{animation:none;display:none;}
+  .dl-rise{opacity:1;transform:none;transition:none;}
+  .dl-buybar{transition:none;}
+}
+</style>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var offer = document.getElementById('oferta');
+  var CHECKOUT = 'a[href*="pay.kiwify.com.br"],a[href*="pay.hotmart.com"]';
+  document.querySelectorAll(CHECKOUT).forEach(function(a){ a.classList.add('dl-shine'); });
+
+  // buy bar
+  var bar = document.getElementById('dlBuybar');
+  if (bar && offer) {
+    var inst = offer.querySelector('.dani-investment-v3__price');
+    var cash = offer.querySelector('.dani-investment-v3__cash');
+    var main = offer.querySelector('.dani-investment-v3__button--main');
+    if (inst) {
+      var n = (inst.querySelector('small') || {}).textContent || '';
+      var v = (inst.querySelector('strong') || {}).textContent || '';
+      var b = document.createElement('b'); b.textContent = v.trim();
+      bar.querySelector('.dl-buybar__inst').append(n.trim().toLowerCase() + ' de', b);
+    }
+    if (cash) bar.querySelector('.dl-buybar__cash').textContent = cash.textContent.replace(/\s+/g, ' ').trim();
+    if (main) bar.querySelector('.dl-buybar__btn').href = main.href;
+    bar.hidden = false;
+    var hero = document.querySelector('main .fold');
+    var pastHero = false, offerVisible = false;
+    function sync(){
+      var on = pastHero && !offerVisible;
+      bar.classList.toggle('is-on', on);
+      document.body.classList.toggle('has-buybar', on);
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function(e){ pastHero = !e[0].isIntersecting; sync(); }).observe(hero);
+      new IntersectionObserver(function(e){ offerVisible = e[0].isIntersecting; sync(); }, {threshold: .25}).observe(offer);
+    } else { pastHero = true; sync(); }
+  }
+
+  // the WhatsApp CTA fold already has the button: hide the floating one there
+  var cta = document.querySelector('.dl-cta');
+  if (cta && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function(e){ document.body.classList.toggle('wa-hide', e[0].isIntersecting); }, {threshold: .3}).observe(cta);
+  }
+
+  // rise on scroll: every fold after the hero, plus the cards inside the content blocks
+  if (reduce || !('IntersectionObserver' in window)) return;
+  var targets = [];
+  document.querySelectorAll('main > .fold').forEach(function(f, i){ if (i) targets.push(f); });
+  document.querySelectorAll('.dm-recebe, .dm-conteudo h3, .dm-conteudo__lista > li, .dm-cuidado__grupo, .dl-faq__item').forEach(function(el){ targets.push(el); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, {rootMargin: '0px 0px -8% 0px'});
+  targets.forEach(function(el){
+    if (el.getBoundingClientRect().top < window.innerHeight * .9) return; // already on screen: no flash
+    el.classList.add('dl-rise'); io.observe(el);
+  });
+})();
+</script>
