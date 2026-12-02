@@ -592,6 +592,26 @@
          "widget": "string"
         }
        ]
+      },
+      {
+       "name": "d11",
+       "label": "10 · dl-aparelhos",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "i7a1b10",
+         "label": "🖼 Capa do Mapa Kármico aberta no computad…",
+         "widget": "image",
+         "required": false
+        },
+        {
+         "name": "i6efc41",
+         "label": "🖼 mockup-capa-900.webp",
+         "widget": "image",
+         "required": false
+        }
+       ]
       }
      ]
     },
