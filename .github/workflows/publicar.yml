@@ -31,7 +31,7 @@ jobs:
             echo "-mkdir public_html/painel"
             echo "put painel/index.html public_html/painel/index.html"
             echo "put painel/config.yml public_html/painel/config.yml"
-            if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -v '^assets/painel/' | grep -q '^assets/'; then echo "put -r assets public_html/_site/assets"; fi
+            if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -v '^assets/painel/' | grep -q '^assets/'; then echo "put -r assets public_html/_site"; fi  # target is the parent: put -r into an existing dir nests (assets/assets)
             if ls out/painel-img/*.webp >/dev/null 2>&1; then  # photos uploaded in the panel, already resized to webp
               echo "-mkdir public_html/_site/assets/painel"
               for f in out/painel-img/*.webp; do echo "put $f public_html/_site/assets/painel/"; done
