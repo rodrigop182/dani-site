@@ -1,4 +1,31 @@
 <style>
+.dl-topo{position:relative;padding:0 16px;background:radial-gradient(ellipse 60% 140% at 50% 0%,rgba(98,3,3,.55),transparent 70%),#1c0606;color:#fff8f1;box-shadow:inset 0 -1px 0 rgba(214,180,109,.45);}
+.dl-topo p{margin:0;padding:0;}
+.dl-topo__in{max-width:1280px;min-height:56px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:12px;}
+.dl-topo__brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;font-weight:600;line-height:1;letter-spacing:.01em;white-space:nowrap;}
+.dl-topo__brand em{font-style:italic;color:#ead3a0;}
+.dl-topo__sym{display:block;width:30px;height:auto;filter:brightness(1.8) saturate(1.2);}
+.dani-bf-top ~ .dl-topo{display:none;}
+@media (max-width:760px){
+  .dl-topo__in{min-height:46px;gap:10px;}
+  .dl-topo__sym{width:26px;}
+  .dl-topo__brand{font-size:21px;}
+}
+/* Celular: o hero aprovado ocupa a tela inteira; desconta a altura da faixa pra ele continuar cabendo. */
+@media (max-width:639px) and (orientation:portrait){
+  .dl-topo ~ .dani-mapa-banner-v4,.dl-topo ~ .dani-mapa-banner-v4 .dani-mapa-banner-v4__wrap{min-height:clamp(614px,calc(100vh - 46px),894px);}
+}
+@media (max-width:380px){
+  .dl-topo ~ .dani-mapa-banner-v4,.dl-topo ~ .dani-mapa-banner-v4 .dani-mapa-banner-v4__wrap{min-height:clamp(574px,calc(100vh - 46px),814px);}
+}
+</style>
+<header class="dl-topo" aria-label="Mapa Kármico">
+  <div class="dl-topo__in">
+    <img class="dl-topo__sym" src="https://danielalefebvre.com.br/_site/assets/r/simbolo-mk-96.webp" alt="" width="30" height="32" decoding="async">
+    <p class="dl-topo__brand">Mapa <em>Kármico</em></p>
+  </div>
+</header>
+<style>
 .dani-mapa-banner-v4,
 .dani-mapa-banner-v4 * {
   box-sizing: border-box;

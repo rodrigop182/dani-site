@@ -1,23 +1,7 @@
-<!--
-  DOBRA DEPOIMENTOS — Mapa Karmico (Daniela Lefebvre)  [ESTEIRA AUTOMATICA - v2 A PROVA DE DIVI]
-  Cola este bloco inteiro num Code Module do Divi, no lugar da galeria antiga.
-  IMPORTANTE: os cards vao ESCRITOS no HTML (nao dependem de JS pra aparecer).
-  Assim renderizam no Visual Builder E no site publicado, mesmo se o Divi filtrar <script>.
-  O JS cuida so do lightbox (ampliar ao clicar) — se ele nao rodar, a esteira continua funcionando.
-
-  DEPOIS DE COLAR: apagar a secao ANTIGA de depoimentos (galeria + titulo velho), senao duplica.
-
-  Padrao: esteira horizontal auto, varios prints visiveis, ~88% da largura, altura fixa,
-  pausa no hover/toque, prefers-reduced-motion. gap 8px. <figure> com margin:0 (senao vao de 80px).
-  Identidade Dani: vinho #500303/#620303, fundo creme, Cormorant Garamond + Plus Jakarta Sans.
-  Guardrails Divi: sem 100vw/100svh; width:100%; altura em px.
--->
 <div class="dl-depo" id="dlDepo">
-
   <div class="dl-depo__inner">
     <header class="dl-depo__head">
       <h2 class="dl-depo__title">Depoimentos sobre o Mapa</h2>
-     
     </header>
 
     <figure class="dl-depo__audio">
@@ -31,28 +15,127 @@
 <source src="https://danielalefebvre.com.br/wp-content/uploads/2023/11/udio-do-WhatsApp-de-2023-11-16-s.mp3" type="audio/mpeg">
 </audio>
     </figure>
-  </div>
 
-  <!-- ESTEIRA: cards escritos no HTML (2 passadas = loop continuo) -->
-  <div class="dl-depo__marquee" id="dlMarquee">
-    <div class="dl-depo__track" id="dlTrack">
-      <figure class="dl-depo__card" data-index="0"><img src="https://danielalefebvre.com.br/_site/assets/r/4-570.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="1"><img src="https://danielalefebvre.com.br/_site/assets/r/12-1-480.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="2"><img src="https://danielalefebvre.com.br/_site/assets/r/9-1-460.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="3"><img src="https://danielalefebvre.com.br/_site/assets/r/21-510.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="4"><img src="https://danielalefebvre.com.br/_site/assets/r/3-530.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="5"><img src="https://danielalefebvre.com.br/_site/assets/r/14-1-510.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="6"><img src="https://danielalefebvre.com.br/_site/assets/r/6-630.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="7"><img src="https://danielalefebvre.com.br/_site/assets/r/10-1-510.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="8"><img src="https://danielalefebvre.com.br/_site/assets/r/11-1-520.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="9"><img src="https://danielalefebvre.com.br/wp-content/uploads/2025/07/13-1.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="10"><img src="https://danielalefebvre.com.br/wp-content/uploads/2025/07/16.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="11"><img src="https://danielalefebvre.com.br/wp-content/uploads/2025/07/22.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
-      <figure class="dl-depo__card" data-index="12"><img src="https://danielalefebvre.com.br/wp-content/uploads/2025/07/23.webp" alt="Depoimento sobre o Mapa Kármico" loading="lazy" decoding="async"></figure>
+    <div class="dl-depo__list">
+      <article class="dl-depo__c">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Oii Dani! Tudo bem?</p><p>Perdão pela demora do feedback. Li e reli várias vezes. E fez total sentido TUDO com a minha vida. Me trouxe um esclarecimento e clareza enorme. Obrigada por me proporcionar tanto autoconhecimento. Bateu toda as informações e me abriu os olhos pra muito padrões que eu tenho na minha vida.</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Olá Boa noite!!</p><p>li o mapa karmico e fiquei muito satisfeito com as nuances abordados nela. Realmente tenho certos padrões de comportamentos karmicos que se alinham com o mapa. Também fico feliz em saber que posso romper com eles, caso eu tome ações necessários para isso. Sinto que foi pra mim e por isso valeu muito a pena.</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>EU ESTOU IMPRESSIONADO!!!!</p><p>Não acredito em nada de vidas passadas e etc</p><p>você descreveu como eu sou !</p><p>e passei a acreditar em algumas coisas que eu não acreditava !</p><p>impressionante</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Bom dia, bem e vc?</p><p>Obrigada</p><p>Obrigada pelo mapa, não tenho palavras pra expressar o quanto me surpreendeu e li muitas coisas que já havia percebido mas não fazia ideia de que eram reais mesmo, fiquei muito reflexiva após a leitura</p><p>Estava me sentindo muito perdida, obrigada por me dar uma luz</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>oi... boa tarde... estou muito surpresa de ter sentido muito profundamente ao ler o mapa carmico, inclusive em algumas partes me emocionei pois estou repetindo os mesmos padrões inclusive nessa vida e eapecificou muito bem com o que venho enfrentando em relação ao karma espiritual sem nem ao menos eu ter te falado qualquer coisa as respeito das visões envolvendo riquezas materiais e espiritos caracterizados assim que frequentemente vejo</p><p>nao disse nada mas você soube mesmo assim 💜</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Olá boa noite!</p><p>Desculpe a demora em responder sobre o que achei do meu mapa Karmico é porque estava em choque kkkk refletindo sobre como TUDO é eu, tudo é real e faz SENTIDO!</p><p>Já fiz diversas Regressão de Vidas passadas/ memórias presencias e nenhuma foi tão precisa e com sentido como a de voces! 😱😱😱😱</p><p>Tudo faz total sentido!</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>nossa, a parte dos problemas com colegas de trabalho e superiores foi certeira, eu tenho muitos problemas com isso</p><p>parece que não importa o que eu faça, as pessoas simplesmente começam a me odiar</p><p>e eu fico super triste, pois eu adoro criar relacionamentos e sou mesmo super empática</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Dani e Ju,</p><p>Obrigada pelos atendimentos e pelos mapas que recebemos da nossa família! Tudo que lemos sobre cada um, foram confirmações de tudo que já vínhamos percebendo como características, desafios e personalidade de cada um. É ótimo ter um norte e uma clareza de tudo aquilo que precisamos trabalhar em nós e ao que devemos estar atentos para termos uma jornada positiva e de evolução!</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>A parte que mais me impressiona é que realmente tenho essa personalidade, essas sombras e esses bloqueios. O que você fez me ajudou muito, nem sei como agradecer!!!</p><p>Gratidão 🙏</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Boa tarde estou bem e você como está ?</p><p>UAAAU!</p><p>Como as coisas são conectadas hoje mesmo estava refletindo sobre a vida e meus relacionamentos e estou chocada como tudo que pensei, está literalmente atrelado ao meu mapa karmático.</p><p>Simplesmente surreal!</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Simplesmente maravilhoso!</p><p>Sou técnica de enfermagem, recentemente faço estudo da doutrina espirita,e antes frequentava a umbanda,e eu tinha certeza que o excesso em relação a um amor nessa vida era devido uma falta em vida passada! Simplesmente maravilhoso,vc tá de parabéns 👏</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Oiiii</p><p>Meu Deus eu amei!!</p><p>Bateu EXTREMAMENTE tudo!!!!</p><p>Tudo mesmo!!!</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Olá querida 🌹</p><p>Muito obrigada pelo seu trabalho 🙏</p><p>Foi o mais claro e objetivo que conheci... Trouxe informações valiosas para mim e acredito que todos precisam ter esse aprofundamento nas suas jornadas! O mapa deixa bem claro sobre como devemos agir ✨🙏</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+      <article class="dl-depo__c dl-depo__c--more">
+        <span class="dl-depo__av dl-depo__av--anon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"/></svg></span>
+        <div class="dl-depo__cb">
+          <p class="dl-depo__who">Cliente do Mapa Kármico</p>
+          <div class="dl-depo__txt"><p>Eu to chocada com esse mapa e olha que só li 7 páginas! É tudo bate com algumas coisas que eu já sabia anteriormente por algumas constelações familiares que já fiz! Parabéns</p></div>
+          <div class="dl-depo__acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg><svg viewBox="0 0 24 24"><path d="M17 14V3h4v11h-4zm0 0-4 8a3 3 0 0 1-3-3v-4H4.5a2 2 0 0 1-2-2.3l1.4-8A2 2 0 0 1 5.9 3H17"/></svg><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4z"/></svg></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="dl-depo__foot">
+      <button class="dl-depo__more" type="button">Ver mais depoimentos</button>
+      <button class="dl-depo__prints" type="button">Ver os prints originais</button>
     </div>
   </div>
-
-  <p class="dl-depo__hint">Toque em um depoimento para ampliar e ler</p> 
 
   <div class="dl-depo__lb" id="dlLb" hidden>
     <button class="dl-depo__lb-close" type="button" aria-label="Fechar">×</button>
@@ -63,163 +146,72 @@
 </div>
 
 <style>
-.dl-depo{
-  --dl-bg:#fdf0f0; --dl-ink:#500303; --dl-wine:#620303;
-  --dl-text:#5a4444; --dl-card:#ffffff; --dl-shadow:0 16px 34px -18px rgba(80,3,3,.34);
-  background:var(--dl-bg); padding:56px 0 60px; width:100%;
-  font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif; box-sizing:border-box; overflow:hidden;
-}
+.dl-depo{--dl-bg:#fdf0f0;--dl-ink:#500303;--dl-wine:#620303;--dl-text:#4a3c3c;--dl-muted:#8a7474;--dl-line:rgba(98,3,3,.12);
+  background:var(--dl-bg);padding:56px 0 64px;width:100%;font-family:'Plus Jakarta Sans',Helvetica,Arial,sans-serif;box-sizing:border-box;overflow:hidden;}
 .dl-depo *,.dl-depo *::before,.dl-depo *::after{box-sizing:border-box;}
-/* container com padding lateral: conserta audio colado na borda */
-.dl-depo__inner{max-width:640px;margin:0 auto;padding:0 20px;}
-.dl-depo__head{text-align:center;margin:0 0 26px;}
-.dl-depo__title{font-family:'Cormorant Garamond',Georgia,serif;color:var(--dl-ink);
-  font-size:clamp(2rem,7vw,2.8rem);line-height:1.08;margin:0 0 10px;font-weight:600;}
-.dl-depo__sub{color:var(--dl-text);opacity:.85;font-size:1rem;margin:0;line-height:1.5;}
-
-.dl-depo__audio{background:var(--dl-card);border-radius:16px;padding:15px 18px;
-  margin:0 auto 32px;max-width:420px;box-shadow:var(--dl-shadow);text-align:center;}
-.dl-depo__audio-label{display:flex;align-items:center;justify-content:center;gap:7px;
-  color:var(--dl-ink);font-weight:600;font-size:.92rem;margin-bottom:10px;}
+.dl-depo__inner{max-width:980px;margin:0 auto;padding:0 18px;}
+.dl-depo__head{text-align:left;max-width:640px;margin:0 auto 22px;}
+.dl-depo__title{font-family:'Cormorant Garamond',Georgia,serif;color:var(--dl-ink);font-size:clamp(2rem,7vw,2.8rem);line-height:1.08;margin:0;font-weight:600;}
+.dl-depo__audio{background:#fff;border-radius:16px;padding:15px 18px;margin:0 auto 28px;max-width:640px;border:1px solid var(--dl-line);text-align:left;}
+.dl-depo__audio-label{display:flex;align-items:center;gap:7px;color:var(--dl-ink);font-weight:600;font-size:.92rem;margin-bottom:10px;}
 .dl-depo__audio-ico{display:inline-flex;color:var(--dl-wine);}
 .dl-depo__player{width:100%;height:38px;}
 
-/* ESTEIRA */
-.dl-depo__marquee{width:88%;max-width:1100px;margin:0 auto;overflow-x:auto;
-  -webkit-overflow-scrolling:touch;scrollbar-width:none;}
-.dl-depo__marquee::-webkit-scrollbar{display:none;}
-.dl-depo__marquee:has(.is-ready){overflow:hidden;}
-.dl-depo__track{display:flex;gap:8px;width:max-content;}
-/* animacao SO liga apos o JS duplicar os cards (-50% exige track dobrado).
-   Sem JS: esteira vira scroll horizontal manual, nunca quebra. */
-.dl-depo__track.is-ready{animation:dl-scroll 60s linear infinite;}
-.dl-depo__marquee:hover .dl-depo__track,
-.dl-depo__marquee:focus-within .dl-depo__track{animation-play-state:paused;}
-.dl-depo__track.is-paused{animation-play-state:paused;}
-/* o deslocamento e a largura EXATA do 1o conjunto (+1 gap), medida pelo JS.
-   -50% erra porque os gaps nao dividem igual entre as duas metades. */
-@keyframes dl-scroll{from{transform:translateX(0);}to{transform:translateX(calc(-1 * var(--dl-shift,50%)));}}
-@media (prefers-reduced-motion:reduce){
-  .dl-depo__track{animation:none;}
-  .dl-depo__marquee{overflow-x:auto;-webkit-overflow-scrolling:touch;}
-}
+.dl-depo__list{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+.dl-depo__c{display:grid;grid-template-columns:44px 1fr;gap:14px;background:#fff;border:1px solid var(--dl-line);border-radius:18px;padding:20px 20px 16px;
+  box-shadow:0 14px 30px -24px rgba(80,3,3,.35);text-align:left;position:relative;break-inside:avoid;}
+.dl-depo__c::before{content:"";position:absolute;left:41px;top:72px;bottom:22px;width:1px;background:var(--dl-line);}
+.dl-depo__av{width:44px;height:44px;border-radius:50%;background:#7a2a2a;color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:1.35rem;}
+.dl-depo__av--anon{background:#f3e1df;}
+.dl-depo__av svg{width:24px;height:24px;fill:none;stroke:var(--dl-wine);stroke-width:1.6;stroke-linecap:round;}
+.dl-depo__who{margin:0 0 6px;font-size:.9rem;color:var(--dl-muted);}
+.dl-depo__txt p{margin:0 0 8px;color:var(--dl-text);font-size:1rem;line-height:1.6;}
+.dl-depo__acts{display:flex;gap:22px;margin-top:10px;}
+.dl-depo__acts svg{width:20px;height:20px;fill:none;stroke:var(--dl-muted);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;}
+.dl-depo.is-collapsed .dl-depo__c--more{display:none;}
 
-/* CARD: figure precisa de margin:0 (padrao do navegador e 40px lateral!) */
-.dl-depo__card{
-  flex:0 0 auto;height:340px;width:auto;
-  display:block;margin:0;padding:0;line-height:0;
-  overflow:hidden;cursor:zoom-in;position:relative;
-  border-radius:10px;box-shadow:0 6px 18px -10px rgba(80,3,3,.5);
-  transition:filter .25s ease;
-}
-.dl-depo__card:hover{filter:brightness(1.04);}
-.dl-depo__card img{height:100%;width:auto;display:block;max-width:none;}
-.dl-depo__card::after{content:"";position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;
-  background:rgba(80,3,3,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='6' cy='6' r='4.2'/%3E%3Cline x1='9.2' y1='9.2' x2='13' y2='13'/%3E%3C/svg%3E") center/14px no-repeat;
-  opacity:.92;pointer-events:none;}
+.dl-depo__foot{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:22px;}
+.dl-depo__more{display:none;min-height:48px;padding:12px 26px;border-radius:999px;border:1px solid rgba(98,3,3,.35);background:#fff;color:var(--dl-ink);
+  font:700 .95rem 'Plus Jakarta Sans',Helvetica,Arial,sans-serif;cursor:pointer;}
+.dl-depo.is-collapsed .dl-depo__more{display:inline-flex;}
+.dl-depo__prints{background:none;border:none;color:var(--dl-ink);opacity:.7;font:600 .85rem 'Plus Jakarta Sans',Helvetica,Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
 
-.dl-depo__hint{text-align:center;color:var(--dl-ink);opacity:.6;font-size:.85rem;margin:18px 0 0;}
-
-/* LIGHTBOX */
-.dl-depo__lb{position:fixed;inset:0;z-index:99999;background:rgba(40,4,4,.92);
-  display:flex;align-items:center;justify-content:center;padding:20px;}
+.dl-depo__lb{position:fixed;inset:0;z-index:99999;background:rgba(40,4,4,.92);display:flex;align-items:center;justify-content:center;padding:20px;}
 .dl-depo__lb[hidden]{display:none;}
 .dl-depo__lb-img{max-width:88vw;max-height:86vh;border-radius:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);}
-.dl-depo__lb-close{position:absolute;top:14px;right:18px;font-size:2.4rem;line-height:1;
-  background:none;border:none;color:#fff;cursor:pointer;opacity:.85;z-index:2;}
-.dl-depo__lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;
-  border-radius:50%;border:none;cursor:pointer;background:rgba(255,255,255,.14);color:#fff;
-  display:flex;align-items:center;justify-content:center;}
+.dl-depo__lb-close{position:absolute;top:14px;right:18px;font-size:2.4rem;line-height:1;background:none;border:none;color:#fff;cursor:pointer;opacity:.85;z-index:2;}
+.dl-depo__lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;background:rgba(255,255,255,.14);color:#fff;display:flex;align-items:center;justify-content:center;}
 .dl-depo__lb-prev{left:12px;} .dl-depo__lb-next{right:12px;}
 
-@media (min-width:900px){ .dl-depo__card{height:400px;} }
+@media (min-width:900px){
+  .dl-depo{padding:88px 0 96px;}
+  .dl-depo__head,.dl-depo__audio{max-width:none;}
+  .dl-depo__audio{max-width:480px;margin-left:0;}
+  .dl-depo__list{max-width:none;display:block;columns:2;column-gap:18px;}
+  .dl-depo__c{margin-bottom:18px;}
+}
 </style>
 
 <script>
 (function(){
   var root=document.getElementById('dlDepo');
   if(!root||root.dataset.init) return; root.dataset.init='1';
-  var BASE='https://danielalefebvre.com.br/wp-content/uploads/2025/07/';
-  var SHOTS=['4','12-1','9-1','21','3','14-1','6','10-1','11-1','13-1','16','22','23'];
-  var track=document.getElementById('dlTrack');
-  var marquee=document.getElementById('dlMarquee');
-  var lb=document.getElementById('dlLb'), lbImg=document.getElementById('dlLbImg'), lbIndex=0;
-  var player=root.querySelector('.dl-depo__player');
-  if(player){
-    player.preload='metadata';
-    try{ player.load(); }catch(e){}
-  }
-
-  // duplica os cards em runtime => loop continuo sem inchar o HTML (navegador reusa do cache)
-  var originals = Array.prototype.slice.call(track.children);
-  originals.forEach(function(c){ c.setAttribute('role','button'); c.setAttribute('tabindex','0'); });
-  originals.forEach(function(c){
-    var clone = c.cloneNode(true);
-    clone.setAttribute('aria-hidden','true');
-    clone.removeAttribute('tabindex');
-    var img = clone.querySelector('img');
-    if(img){ img.setAttribute('loading','lazy'); img.removeAttribute('fetchpriority'); img.alt=''; }
-    track.appendChild(clone);
-  });
-
-  // mede a largura exata do 1o conjunto (cards + gaps entre eles + 1 gap de emenda)
-  function setShift(){
-    var gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 0;
-    var w = 0;
-    originals.forEach(function(c){ w += c.getBoundingClientRect().width; });
-    w += gap * originals.length;      // 1 gap depois de cada card do 1o conjunto
-    track.style.setProperty('--dl-shift', w + 'px');
-  }
-  // espera as imagens medirem (largura depende delas)
-  // a animacao SO liga depois de medir: com --dl-shift ausente o CSS cai no
-  // fallback 50%, que e justamente o valor que repete o slide na emenda.
-  var started = false;
-  function ready(){ if(started) return; started = true; setShift(); track.classList.add('is-ready'); }
-  // rede lenta nao pode deixar a esteira parada pra sempre
-  setTimeout(ready, 3000);
-  // espera SO os originais: os clones sao lazy e fora da tela, entao nunca
-  // disparam load enquanto a esteira esta parada (o loop travaria a si mesmo).
-  var imgs = originals.map(function(c){ return c.querySelector('img'); }).filter(Boolean);
-  var pending = imgs.filter(function(i){ return !i.complete; }).length;
-  if(pending === 0){ ready(); }
-  else {
-    imgs.forEach(function(i){
-      if(i.complete) return;
-      function done(){ if(--pending === 0) ready(); }
-      i.addEventListener('load', done);
-      i.addEventListener('error', done);
-    });
-  }
-  window.addEventListener('resize', setShift);
-  function openLb(i){ lbIndex=(i+SHOTS.length)%SHOTS.length; lbImg.src=BASE+SHOTS[lbIndex]+'.webp';
-    lb.hidden=false; document.body.style.overflow='hidden'; }
+  var SHOTS=["https://danielalefebvre.com.br/wp-content/uploads/2025/07/4.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/12-1.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/9-1.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/21.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/3.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/14-1.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/6.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/10-1.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/11-1.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/13-1.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/16.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/22.webp", "https://danielalefebvre.com.br/wp-content/uploads/2025/07/23.webp"];
+  if(root.querySelectorAll('.dl-depo__c--more').length) root.classList.add('is-collapsed');
+  root.querySelector('.dl-depo__more').addEventListener('click',function(){ root.classList.remove('is-collapsed'); });
+  var lb=document.getElementById('dlLb'), lbImg=document.getElementById('dlLbImg'), idx=0;
+  function openLb(i){ idx=(i+SHOTS.length)%SHOTS.length; lbImg.src=SHOTS[idx]; lb.hidden=false; document.body.style.overflow='hidden'; }
   function closeLb(){ lb.hidden=true; lbImg.src=''; document.body.style.overflow=''; }
-
-  track.addEventListener('click',function(e){
-    var c=e.target.closest('.dl-depo__card'); if(!c) return;
-    openLb(parseInt(c.dataset.index,10));
-  });
-  track.addEventListener('keydown',function(e){
-    var c=e.target.closest('.dl-depo__card'); if(!c) return;
-    if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openLb(parseInt(c.dataset.index,10)); }
-  });
-  // pausa enquanto o dedo esta na tela; sem o touchend a esteira congela pra sempre
-  marquee.addEventListener('touchstart',function(){ track.classList.add('is-paused'); },{passive:true});
-  marquee.addEventListener('touchend',function(){ track.classList.remove('is-paused'); },{passive:true});
-  marquee.addEventListener('touchcancel',function(){ track.classList.remove('is-paused'); },{passive:true});
-  root.querySelector('.dl-depo__lb-prev').addEventListener('click',function(e){e.stopPropagation();openLb(lbIndex-1);});
-  root.querySelector('.dl-depo__lb-next').addEventListener('click',function(e){e.stopPropagation();openLb(lbIndex+1);});
+  root.querySelector('.dl-depo__prints').addEventListener('click',function(){ openLb(0); });
+  root.querySelector('.dl-depo__lb-prev').addEventListener('click',function(e){e.stopPropagation();openLb(idx-1);});
+  root.querySelector('.dl-depo__lb-next').addEventListener('click',function(e){e.stopPropagation();openLb(idx+1);});
   root.querySelector('.dl-depo__lb-close').addEventListener('click',closeLb);
   lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
-  document.addEventListener('keydown',function(e){
-    if(lb.hidden) return;
-    if(e.key==='Escape') closeLb();
-    if(e.key==='ArrowRight') openLb(lbIndex+1);
-    if(e.key==='ArrowLeft') openLb(lbIndex-1);
-  });
+  document.addEventListener('keydown',function(e){ if(lb.hidden) return;
+    if(e.key==='Escape') closeLb(); if(e.key==='ArrowRight') openLb(idx+1); if(e.key==='ArrowLeft') openLb(idx-1); });
   var sx=0;
   lb.addEventListener('touchstart',function(e){ sx=e.touches[0].clientX; },{passive:true});
-  lb.addEventListener('touchend',function(e){ var dx=e.changedTouches[0].clientX-sx;
-    if(Math.abs(dx)>45) openLb(dx<0?lbIndex+1:lbIndex-1); },{passive:true});
+  lb.addEventListener('touchend',function(e){ var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>45) openLb(dx<0?idx+1:idx-1); },{passive:true});
 })();
 </script>
